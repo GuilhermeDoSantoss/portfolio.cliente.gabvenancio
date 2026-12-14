@@ -1,1633 +1,1043 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Gabriel Venancio — Personal Trainer certificado no Rio de Janeiro. Metodologia científica, transformação real. Agende sua avaliação gratuita." />
-  <title>Gabriel Venancio | Personal Trainer de Elite · Rio de Janeiro</title>
+  <script>document.documentElement.className='js';</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Gabriel Venancio | Personal Trainer e Atleta de Fisiculturismo · Rio de Janeiro</title>
+  <meta name="description" content="Gabriel Venancio, personal trainer e professor de Educação Física (CREF 066381), especialista em Biomecânica, pós-graduado em Nutrição Esportiva e atleta de fisiculturismo. Personal presencial no Rio de Janeiro e consultoria online. Agende sua avaliação gratuita." />
+  <meta name="author" content="Gabriel Venancio" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#070708" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5r0ceAi77ofyhKluuUBJUzdOIMc4aEZR9Xlgif5W6zg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="canonical" href="https://personal-gabriel.vercel.app/" />
 
+  <!-- Open Graph / redes sociais -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Gabriel Venancio · Personal Trainer" />
+  <meta property="og:url" content="https://personal-gabriel.vercel.app/" />
+  <meta property="og:title" content="Gabriel Venancio | Personal Trainer e Atleta de Fisiculturismo" />
+  <meta property="og:description" content="Ciência no método, disciplina na execução. Personal presencial no Rio de Janeiro e consultoria online para todo o Brasil. Avaliação gratuita." />
+  <meta property="og:image" content="https://personal-gabriel.vercel.app/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Gabriel Venancio, personal trainer, de braços cruzados com fundo escuro e iluminação dourada" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Gabriel Venancio | Personal Trainer e Atleta de Fisiculturismo" />
+  <meta name="twitter:description" content="Ciência no método, disciplina na execução. Agende sua avaliação gratuita." />
+  <meta name="twitter:image" content="https://personal-gabriel.vercel.app/og-image.jpg" />
+
+  <!-- Favicons -->
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <!-- Fontes -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" />
 
-<style>
-/* ═══════════════════════════════════════════════════════════
-   RESET & TOKENS
-═══════════════════════════════════════════════════════════ */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  <link rel="preload" as="image" type="image/webp"
+        imagesrcset="assets/img/hero-gabriel-640.webp 640w, assets/img/hero-gabriel-1000.webp 1000w"
+        imagesizes="(max-width: 960px) 90vw, 45vw" fetchpriority="high" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <script src="assets/js/main.js" defer></script>
 
-:root {
-  /* Palette */
-  --ink:      #080808;
-  --ink-2:    #101010;
-  --ink-3:    #181818;
-  --ink-4:    #242424;
-  --ink-5:    #2e2e2e;
-  --gold:     #C8A45A;
-  --gold-lt:  #E2C07A;
-  --gold-dk:  #8C6E32;
-  --gold-dim: rgba(200,164,90,.12);
-  --cream:    #F2EDE4;
-  --cream-2:  #B8B09A;
-  --cream-3:  #787060;
-  /* Typography */
-  --ff-display: 'Bebas Neue', sans-serif;
-  --ff-serif:   'Cormorant Garamond', serif;
-  --ff-body:    'DM Sans', sans-serif;
-  /* Motion */
-  --ease:     cubic-bezier(.22,.68,0,1.2);
-  --ease-out: cubic-bezier(.16,1,.3,1);
-  --dur:      .45s;
-  /* Spacing scale */
-  --space-xs:  8px;
-  --space-sm:  16px;
-  --space-md:  32px;
-  --space-lg:  64px;
-  --space-xl:  120px;
-  /* Layout */
-  --max-w:    1200px;
-  --radius:   2px;
-}
-
-body {
-  background: var(--ink);
-  color: var(--cream);
-  font-family: var(--ff-body);
-  font-weight: 300;
-  font-size: 16px;
-  line-height: 1.65;
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-}
-
-a { text-decoration: none; color: inherit; }
-button { cursor: pointer; font-family: inherit; }
-img { display: block; max-width: 100%; height: auto; }
-::selection { background: var(--gold); color: var(--ink); }
-
-::-webkit-scrollbar { width: 3px; }
-::-webkit-scrollbar-track { background: var(--ink-2); }
-::-webkit-scrollbar-thumb { background: var(--gold-dk); }
-
-/* ═══════════════════════════════════════════════════════════
-   NOISE TEXTURE OVERLAY
-═══════════════════════════════════════════════════════════ */
-body::after {
-  content: '';
-  position: fixed; inset: 0; z-index: 9000; pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
-  opacity: .028;
-}
-
-/* ═══════════════════════════════════════════════════════════
-   LOADER
-═══════════════════════════════════════════════════════════ */
-#loader {
-  position: fixed; inset: 0; z-index: 9999;
-  background: var(--ink);
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;
-  transition: opacity .55s ease, visibility .55s ease;
-}
-#loader.out { opacity: 0; visibility: hidden; }
-
-.ld-word {
-  font-family: var(--ff-display);
-  font-size: clamp(1.6rem,4vw,2.6rem);
-  letter-spacing: .22em;
-  color: var(--gold);
-  overflow: hidden;
-}
-.ld-bar {
-  width: 160px; height: 1px;
-  background: var(--ink-4); position: relative; overflow: hidden;
-}
-.ld-bar::after {
-  content: '';
-  position: absolute; inset-block: 0; left: -100%; width: 100%;
-  background: linear-gradient(90deg, transparent, var(--gold), var(--gold-lt));
-  animation: ld-fill 1.5s var(--ease-out) forwards;
-}
-@keyframes ld-fill { to { left: 0; } }
-
-/* ═══════════════════════════════════════════════════════════
-   LAYOUT HELPERS
-═══════════════════════════════════════════════════════════ */
-.wrap { max-width: var(--max-w); margin-inline: auto; padding-inline: var(--space-md); }
-.section { padding-block: var(--space-xl); }
-.section--alt { background: var(--ink-2); }
-
-.eyebrow {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-size: .68rem; letter-spacing: .22em; text-transform: uppercase;
-  color: var(--gold); margin-bottom: var(--space-sm);
-}
-.eyebrow::before { content: ''; display: block; width: 24px; height: 1px; background: var(--gold); }
-
-.section-h {
-  font-family: var(--ff-display);
-  font-size: clamp(2.4rem,5vw,4rem);
-  letter-spacing: .04em; line-height: 1.0;
-  color: var(--cream);
-}
-.section-p { font-size: .96rem; color: var(--cream-3); line-height: 1.75; max-width: 480px; margin-top: 14px; }
-.gold-bar { width: 40px; height: 2px; background: linear-gradient(90deg,var(--gold),transparent); margin-block: 24px; }
-
-/* ═══════════════════════════════════════════════════════════
-   BUTTONS
-═══════════════════════════════════════════════════════════ */
-.btn {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 14px 32px;
-  font-size: .76rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase;
-  border: none; position: relative; overflow: hidden;
-  transition: transform .2s var(--ease), box-shadow .2s ease;
-  white-space: nowrap;
-}
-.btn:active { transform: scale(.97); }
-
-.btn--gold {
-  background: var(--gold); color: var(--ink);
-}
-.btn--gold::before {
-  content: ''; position: absolute; inset: 0;
-  background: var(--gold-lt);
-  transform: scaleX(0); transform-origin: left;
-  transition: transform .35s var(--ease-out);
-}
-.btn--gold > * { position: relative; z-index: 1; }
-.btn--gold:hover::before { transform: scaleX(1); }
-.btn--gold:hover { box-shadow: 0 0 28px rgba(200,164,90,.35); transform: translateY(-1px); }
-
-.btn--ghost {
-  background: transparent;
-  color: var(--gold);
-  border: 1px solid var(--gold-dk);
-}
-.btn--ghost:hover { background: var(--gold-dim); border-color: var(--gold); }
-
-.btn--full { width: 100%; justify-content: center; }
-
-/* ═══════════════════════════════════════════════════════════
-   HEADER / NAV
-═══════════════════════════════════════════════════════════ */
-.header {
-  position: fixed; top: 0; inset-inline: 0; z-index: 500;
-  padding-block: 22px;
-  transition: background .4s ease, padding .35s ease, border-color .4s ease;
-  border-bottom: 1px solid transparent;
-}
-.header.stuck {
-  background: rgba(8,8,8,.92);
-  backdrop-filter: blur(18px);
-  padding-block: 14px;
-  border-color: rgba(200,164,90,.12);
-}
-.nav {
-  display: flex; align-items: center; justify-content: space-between;
-  gap: var(--space-md);
-}
-.nav-logo {
-  display: flex; align-items: center; gap: 10px;
-  flex-shrink: 0;
-}
-.nav-logo-icon {
-  width: 34px; height: 34px;
-  border: 1px solid var(--gold-dk);
-  display: grid; place-items: center;
-  color: var(--gold); font-size: .78rem;
-}
-.nav-logo-name {
-  font-family: var(--ff-display);
-  font-size: 1rem; letter-spacing: .12em;
-  color: var(--cream);
-}
-.nav-logo-name em { color: var(--gold); font-style: normal; }
-
-.nav-links {
-  display: flex; gap: 32px; list-style: none;
-}
-.nav-links a {
-  font-size: .73rem; letter-spacing: .13em; text-transform: uppercase;
-  color: var(--cream-2); position: relative;
-  transition: color .25s;
-}
-.nav-links a::after {
-  content: ''; position: absolute; bottom: -3px; left: 0;
-  width: 0; height: 1px; background: var(--gold);
-  transition: width .3s var(--ease-out);
-}
-.nav-links a:hover,
-.nav-links a.active { color: var(--gold); }
-.nav-links a:hover::after,
-.nav-links a.active::after { width: 100%; }
-
-.nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-.nav-cref {
-  font-size: .68rem; letter-spacing: .12em; text-transform: uppercase;
-  color: var(--gold-dk); padding: 8px 14px;
-  border: 1px solid rgba(200,164,90,.2);
-  display: none;
-}
-
-/* Hamburger */
-.nav-hamburger {
-  display: none; flex-direction: column; justify-content: center;
-  gap: 5px; background: none; border: none; padding: 6px;
-}
-.nav-hamburger span {
-  display: block; width: 22px; height: 1px;
-  background: var(--cream-2);
-  transition: all .3s var(--ease-out);
-}
-.nav-hamburger.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
-.nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
-.nav-hamburger.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
-
-/* Drawer */
-.nav-drawer {
-  position: fixed; inset: 0; z-index: 490;
-  background: var(--ink);
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 36px;
-  opacity: 0; visibility: hidden;
-  transition: opacity .35s ease, visibility .35s ease;
-}
-.nav-drawer.open { opacity: 1; visibility: visible; }
-.nav-drawer a {
-  font-family: var(--ff-display);
-  font-size: clamp(2rem,7vw,3.2rem);
-  letter-spacing: .1em;
-  color: var(--cream-2);
-  transition: color .2s;
-}
-.nav-drawer a:hover { color: var(--gold); }
-.nav-drawer .drawer-cta { margin-top: 16px; }
-
-/* ═══════════════════════════════════════════════════════════
-   HERO
-═══════════════════════════════════════════════════════════ */
-.hero {
-  min-height: 100svh;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  position: relative;
-  overflow: hidden;
-}
-
-/* atmospheric layers */
-.hero-atmo {
-  position: absolute; inset: 0; pointer-events: none; z-index: 0;
-  background:
-    radial-gradient(ellipse 60% 70% at 72% 50%, rgba(200,164,90,.07) 0%, transparent 65%),
-    radial-gradient(ellipse 30% 50% at 10% 80%, rgba(200,164,90,.04) 0%, transparent 60%);
-}
-.hero-grid-lines {
-  position: absolute; inset: 0; pointer-events: none; z-index: 0;
-  background-image:
-    linear-gradient(rgba(200,164,90,.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(200,164,90,.035) 1px, transparent 1px);
-  background-size: 68px 68px;
-  mask-image: radial-gradient(ellipse 90% 90% at center, black 0%, transparent 75%);
-}
-
-/* left column */
-.hero-text {
-  position: relative; z-index: 1;
-  display: flex; align-items: center;
-  padding: 120px var(--space-md) 80px;
-  padding-left: max(var(--space-md), calc((100vw - var(--max-w)) / 2 + var(--space-md)));
-}
-.hero-inner { max-width: 560px; }
-
-.hero-badge {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 7px 16px;
-  border: 1px solid rgba(200,164,90,.3);
-  background: rgba(200,164,90,.06);
-  font-size: .68rem; letter-spacing: .18em; text-transform: uppercase;
-  color: var(--gold); margin-bottom: 36px;
-}
-.hero-badge i { font-size: .62rem; }
-
-.hero-h1 {
-  font-family: var(--ff-display);
-  font-size: clamp(3rem, 7.5vw, 6.2rem);
-  line-height: .96; letter-spacing: .025em;
-  color: var(--cream); margin-bottom: 28px;
-}
-.hero-h1 .line-gold {
-  display: block;
-  background: linear-gradient(125deg, var(--gold-lt) 0%, var(--gold) 50%, var(--gold-dk) 100%);
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.hero-sub {
-  font-size: 1rem; color: var(--cream-2); line-height: 1.75;
-  max-width: 430px; margin-bottom: 44px;
-}
-.hero-sub strong { color: var(--cream); font-weight: 500; }
-
-.hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 56px; }
-.hero-ctas .btn { padding: 15px 36px; font-size: .78rem; }
-
-.hero-metrics {
-  display: flex; gap: 40px;
-  padding-top: 28px;
-  border-top: 1px solid rgba(200,164,90,.14);
-}
-.metric-n {
-  font-family: var(--ff-display);
-  font-size: 2rem; color: var(--gold);
-  letter-spacing: .04em; line-height: 1;
-}
-.metric-l {
-  font-size: .68rem; letter-spacing: .12em; text-transform: uppercase;
-  color: var(--cream-3); margin-top: 4px;
-}
-
-/* right column — photo */
-.hero-photo-col {
-  position: relative; z-index: 1;
-  overflow: hidden;
-  /* Desktop: column fills the full grid row (100svh via .hero min-height).
-     min-height guards against any edge-case collapse.            */
-  min-height: 480px;
-}
-.hero-photo-col img {
-  /* Absolutely fill the parent — decouples image intrinsic size from layout */
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  display: block;
-  filter: grayscale(12%) contrast(1.06);
-}
-.hero-photo-col .photo-fade {
-  position: absolute; inset: 0;
-  background:
-    linear-gradient(90deg, var(--ink) 0%, transparent 24%),
-    linear-gradient(0deg,  var(--ink) 0%, transparent 20%);
-}
-/* corner brackets */
-.hero-photo-col .corner {
-  position: absolute; width: 52px; height: 52px; pointer-events: none;
-}
-.corner--tl { top: 28px; left: 28px; border-top: 1.5px solid var(--gold); border-left: 1.5px solid var(--gold); }
-.corner--br { bottom: 28px; right: 28px; border-bottom: 1.5px solid var(--gold); border-right: 1.5px solid var(--gold); }
-
-/* floating credential card */
-.hero-cred-card {
-  position: absolute; bottom: 56px; left: 0;
-  display: flex; align-items: center; gap: 14px;
-  background: var(--ink-2);
-  border: 1px solid var(--gold-dk);
-  padding: 16px 22px;
-  max-width: calc(100% - 16px);
-  box-shadow: 0 0 40px rgba(200,164,90,.15);
-}
-.cred-card-icon {
-  width: 40px; height: 40px; flex-shrink: 0;
-  background: linear-gradient(135deg, var(--gold-dk), var(--gold));
-  display: grid; place-items: center;
-  color: var(--ink); font-size: .95rem;
-}
-.cred-card-text strong {
-  display: block; font-size: .84rem; font-weight: 500; color: var(--cream);
-}
-.cred-card-text span { font-size: .66rem; letter-spacing: .08em; color: var(--gold); }
-
-/* scroll indicator */
-.scroll-cue {
-  position: absolute; bottom: 32px; left: 50%;
-  transform: translateX(-50%);
-  display: flex; flex-direction: column; align-items: center; gap: 6px;
-  z-index: 2;
-}
-.scroll-cue span { font-size: .58rem; letter-spacing: .2em; text-transform: uppercase; color: var(--cream-3); }
-.scroll-cue-line {
-  width: 1px; height: 44px;
-  background: linear-gradient(to bottom, var(--gold), transparent);
-  animation: cue-pulse 2.2s ease infinite;
-}
-@keyframes cue-pulse { 0%,100%{opacity:.3;transform:scaleY(.85)} 50%{opacity:1;transform:scaleY(1)} }
-
-/* ═══════════════════════════════════════════════════════════
-   CREDENTIAL STRIP
-═══════════════════════════════════════════════════════════ */
-.cred-strip {
-  background: var(--ink-2);
-  border-top: 1px solid rgba(200,164,90,.1);
-  border-bottom: 1px solid rgba(200,164,90,.1);
-  padding-block: 22px;
-  overflow: hidden;
-}
-.cred-strip-inner {
-  display: flex; align-items: center; justify-content: center;
-  gap: 40px; flex-wrap: wrap;
-}
-.cred-chip {
-  display: flex; align-items: center; gap: 9px;
-  font-size: .72rem; letter-spacing: .1em; text-transform: uppercase;
-  color: var(--cream-3);
-}
-.cred-chip i { color: var(--gold); font-size: .78rem; }
-.cred-divider { width: 1px; height: 20px; background: rgba(200,164,90,.18); }
-
-/* ═══════════════════════════════════════════════════════════
-   ABOUT
-═══════════════════════════════════════════════════════════ */
-.about-grid {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 88px; align-items: center;
-}
-.about-photo-wrap {
-  position: relative;
-}
-/* offset frame */
-.about-photo-wrap::before {
-  content: '';
-  position: absolute; inset: -12px -12px 12px 12px;
-  border: 1px solid rgba(200,164,90,.16); z-index: 0;
-}
-.about-photo-wrap img {
-  position: relative; z-index: 1;
-  width: 100%; aspect-ratio: 4/5;
-  object-fit: cover; object-position: top;
-  filter: grayscale(10%);
-}
-.about-years {
-  position: absolute; bottom: -16px; right: -16px; z-index: 2;
-  background: var(--gold); color: var(--ink);
-  padding: 16px 20px; text-align: center;
-  min-width: 88px;
-}
-.about-years .n { display: block; font-family: var(--ff-display); font-size: 2rem; line-height: 1; }
-.about-years .l { font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; }
-
-.about-copy { }
-.about-copy p { font-size: .96rem; color: var(--cream-2); line-height: 1.82; margin-bottom: 16px; }
-.about-copy p strong { color: var(--cream); font-weight: 500; }
-
-.cred-list { list-style: none; margin-top: 24px; display: flex; flex-direction: column; gap: 9px; }
-.cred-list li { display: flex; align-items: center; gap: 12px; font-size: .85rem; color: var(--cream-2); }
-.cred-list i { color: var(--gold); font-size: .65rem; flex-shrink: 0; width: 14px; }
-.about-cta { margin-top: 36px; }
-
-/* ═══════════════════════════════════════════════════════════
-   RESULTS GRID
-═══════════════════════════════════════════════════════════ */
-.results-head {
-  display: flex; align-items: flex-end; justify-content: space-between;
-  gap: 24px; flex-wrap: wrap; margin-bottom: 48px;
-}
-.results-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  gap: 3px;
-}
-.result-card {
-  position: relative; overflow: hidden;
-  aspect-ratio: 3/4;
-  background: var(--ink-3);
-  cursor: pointer;
-}
-.result-card img {
-  width: 100%; height: 100%;
-  object-fit: cover; object-position: top;
-  transition: transform .6s var(--ease-out), filter .4s ease;
-  filter: grayscale(25%) brightness(.85);
-}
-.result-card:hover img {
-  transform: scale(1.04);
-  filter: grayscale(0%) brightness(1);
-}
-.result-card-over {
-  position: absolute; inset: 0;
-  background: linear-gradient(to top, rgba(8,8,8,.88) 0%, transparent 55%);
-  display: flex; align-items: flex-end; padding: 22px;
-  transition: background .4s ease;
-}
-.result-card:hover .result-card-over {
-  background: linear-gradient(to top, rgba(8,8,8,.75) 0%, transparent 55%);
-}
-.result-card-over strong { display: block; font-size: .94rem; font-weight: 500; color: var(--cream); }
-.result-card-over span { font-size: .72rem; letter-spacing: .07em; color: var(--gold); margin-top: 2px; }
-
-/* placeholder card */
-.result-ph {
-  width: 100%; height: 100%;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 12px;
-  background: var(--ink-3);
-}
-.result-ph i { font-size: 2rem; color: var(--gold-dk); opacity: .3; }
-.result-ph span { font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; color: var(--cream-3); }
-
-/* ═══════════════════════════════════════════════════════════
-   SERVICES
-═══════════════════════════════════════════════════════════ */
-.services-lede {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 40px; align-items: end; margin-bottom: 56px;
-}
-.services-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  gap: 3px;
-}
-.svc-card {
-  background: var(--ink-2);
-  padding: 44px 36px;
-  border: 1px solid rgba(200,164,90,.07);
-  position: relative; overflow: hidden;
-  transition: border-color .35s, background .35s;
-}
-.svc-card::before {
-  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1.5px;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
-  transform: scaleX(0); transform-origin: center;
-  transition: transform .5s var(--ease-out);
-}
-.svc-card:hover::before { transform: scaleX(1); }
-.svc-card:hover { border-color: rgba(200,164,90,.2); background: var(--ink-3); }
-.svc-card.svc-featured {
-  border-color: rgba(200,164,90,.22);
-  background: linear-gradient(135deg, rgba(200,164,90,.07) 0%, var(--ink-2) 55%);
-}
-.svc-card.svc-featured::before { transform: scaleX(1); }
-
-.svc-num {
-  font-family: var(--ff-display); font-size: 3rem;
-  color: rgba(200,164,90,.1); line-height: 1; margin-bottom: 20px;
-}
-.svc-ico {
-  width: 44px; height: 44px;
-  border: 1px solid rgba(200,164,90,.25);
-  display: grid; place-items: center;
-  color: var(--gold); font-size: .9rem; margin-bottom: 24px;
-}
-.svc-title {
-  font-family: var(--ff-display); font-size: 1.4rem; letter-spacing: .04em;
-  color: var(--cream); margin-bottom: 12px;
-}
-.svc-desc { font-size: .86rem; color: var(--cream-3); line-height: 1.7; margin-bottom: 24px; }
-.svc-feats { list-style: none; display: flex; flex-direction: column; gap: 8px; }
-.svc-feats li { display: flex; align-items: center; gap: 10px; font-size: .8rem; color: var(--cream-2); }
-.svc-feats i { color: var(--gold); font-size: .58rem; flex-shrink: 0; }
-.svc-badge {
-  position: absolute; top: 16px; right: 16px;
-  padding: 4px 12px; background: var(--gold); color: var(--ink);
-  font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600;
-}
-
-/* ═══════════════════════════════════════════════════════════
-   DIFFERENTIALS
-═══════════════════════════════════════════════════════════ */
-.diff-grid {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 88px; align-items: start;
-}
-.diff-list { display: flex; flex-direction: column; margin-top: 40px; }
-.diff-item {
-  display: flex; gap: 20px; padding-block: 24px;
-  border-bottom: 1px solid rgba(200,164,90,.1);
-}
-.diff-item:first-child { border-top: 1px solid rgba(200,164,90,.1); }
-.diff-num {
-  font-family: var(--ff-display); font-size: 1.1rem;
-  color: var(--gold-dk); flex-shrink: 0; width: 28px; margin-top: 2px;
-}
-.diff-body strong {
-  display: block; font-size: .94rem; font-weight: 500;
-  color: var(--cream); margin-bottom: 5px;
-}
-.diff-body p { font-size: .84rem; color: var(--cream-3); line-height: 1.65; }
-
-.diff-photo-col { position: relative; }
-.diff-photo-col img {
-  width: 100%; aspect-ratio: 4/5;
-  object-fit: cover; object-position: top;
-  filter: grayscale(12%);
-}
-.diff-photo-col::after {
-  content: ''; position: absolute; inset: 0;
-  background: linear-gradient(135deg, rgba(200,164,90,.07) 0%, transparent 55%);
-  pointer-events: none;
-}
-.diff-quote {
-  position: absolute; bottom: 0; left: 0; right: 0; z-index: 1;
-  background: var(--ink);
-  border-left: 2px solid var(--gold);
-  padding: 20px 24px;
-}
-.diff-quote p {
-  font-family: var(--ff-serif); font-style: italic;
-  font-size: 1rem; color: var(--cream-2); line-height: 1.5;
-}
-.diff-quote cite {
-  display: block; font-size: .68rem; letter-spacing: .12em;
-  text-transform: uppercase; color: var(--gold);
-  margin-top: 8px; font-style: normal;
-}
-
-/* ═══════════════════════════════════════════════════════════
-   TESTIMONIALS
-═══════════════════════════════════════════════════════════ */
-.testi-header { text-align: center; max-width: 520px; margin-inline: auto; margin-bottom: 52px; }
-.testi-header .section-p { margin-inline: auto; }
-.testi-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  gap: 3px;
-}
-.testi-card {
-  background: var(--ink-2);
-  padding: 38px;
-  border: 1px solid rgba(200,164,90,.07);
-  transition: border-color .35s;
-}
-.testi-card:hover { border-color: rgba(200,164,90,.22); }
-.testi-card.testi-hi {
-  background: linear-gradient(135deg, rgba(200,164,90,.08) 0%, var(--ink-2) 55%);
-  border-color: rgba(200,164,90,.2);
-}
-.testi-stars { display: flex; gap: 3px; margin-bottom: 20px; }
-.testi-stars i { color: var(--gold); font-size: .7rem; }
-.testi-text {
-  font-family: var(--ff-serif); font-style: italic;
-  font-size: 1.02rem; color: var(--cream-2); line-height: 1.72;
-  margin-bottom: 28px; position: relative; padding-left: 20px;
-}
-.testi-text::before {
-  content: '\201C';
-  position: absolute; left: 0; top: -4px;
-  font-size: 2.4rem; color: var(--gold-dk); line-height: 1; font-style: normal;
-}
-.testi-author { display: flex; align-items: center; gap: 14px; }
-.testi-avatar {
-  width: 42px; height: 42px; border-radius: 50%;
-  border: 1px solid rgba(200,164,90,.3);
-  overflow: hidden; flex-shrink: 0;
-  background: var(--ink-4); display: grid; place-items: center;
-}
-.testi-avatar img { width: 100%; height: 100%; object-fit: cover; }
-.testi-avatar i { color: var(--gold-dk); font-size: .9rem; }
-.testi-name { font-size: .86rem; font-weight: 500; color: var(--cream); }
-.testi-result { font-size: .68rem; letter-spacing: .08em; color: var(--gold); margin-top: 2px; }
-
-/* ═══════════════════════════════════════════════════════════
-   PLANS
-═══════════════════════════════════════════════════════════ */
-.plans-header { text-align: center; max-width: 500px; margin-inline: auto; margin-bottom: 52px; }
-.plans-header .section-p { margin-inline: auto; }
-.plans-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  gap: 3px;
-}
-.plan-card {
-  background: var(--ink-3);
-  padding: 44px 36px;
-  border: 1px solid rgba(200,164,90,.07);
-  display: flex; flex-direction: column;
-  transition: border-color .35s;
-}
-.plan-card:hover { border-color: rgba(200,164,90,.2); }
-.plan-card.plan-hi {
-  background: linear-gradient(155deg, rgba(200,164,90,.1) 0%, var(--ink-3) 45%);
-  border-color: rgba(200,164,90,.28);
-}
-.plan-badge-wrap { font-size: .64rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 9px; }
-.plan-name { font-family: var(--ff-display); font-size: 1.65rem; letter-spacing: .04em; color: var(--cream); margin-bottom: 5px; }
-.plan-tagline { font-size: .8rem; color: var(--cream-3); margin-bottom: 24px; }
-.plan-price {
-  font-size: .75rem; color: var(--gold); letter-spacing: .1em; text-transform: uppercase;
-  padding-block: 12px;
-  border-top: 1px solid rgba(200,164,90,.15);
-  border-bottom: 1px solid rgba(200,164,90,.15);
-  margin-bottom: 26px;
-}
-.plan-feats { list-style: none; flex: 1; display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
-.plan-feats li { display: flex; align-items: flex-start; gap: 11px; font-size: .82rem; color: var(--cream-2); }
-.plan-feats i { color: var(--gold); font-size: .64rem; flex-shrink: 0; margin-top: 4px; }
-
-/* ═══════════════════════════════════════════════════════════
-   MID-PAGE CTA BAND
-═══════════════════════════════════════════════════════════ */
-.cta-band {
-  background:
-    linear-gradient(135deg, rgba(200,164,90,.11) 0%, rgba(200,164,90,.03) 40%, var(--ink-2) 100%);
-  border-top: 1px solid rgba(200,164,90,.15);
-  border-bottom: 1px solid rgba(200,164,90,.15);
-  padding-block: 80px; text-align: center;
-}
-.cta-band .section-h { max-width: 560px; margin-inline: auto; margin-bottom: 14px; }
-.cta-band .section-p { margin-inline: auto; margin-bottom: 40px; }
-.cta-band-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-.cta-band-actions .btn { padding: 15px 40px; font-size: .78rem; }
-
-/* ═══════════════════════════════════════════════════════════
-   CONTACT
-═══════════════════════════════════════════════════════════ */
-.contact-grid {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 80px; align-items: start;
-}
-.contact-lede { }
-.contact-lede h2 { margin-bottom: 12px; }
-.contact-lede p { font-size: .94rem; color: var(--cream-3); line-height: 1.75; margin-bottom: 36px; }
-
-.contact-items { display: flex; flex-direction: column; }
-.c-item {
-  display: flex; gap: 18px; align-items: center;
-  padding-block: 17px;
-  border-bottom: 1px solid rgba(200,164,90,.1);
-  cursor: pointer;
-  transition: padding-left .25s var(--ease-out);
-}
-.c-item:first-child { border-top: 1px solid rgba(200,164,90,.1); }
-.c-item:hover { padding-left: 6px; }
-.c-item-ico {
-  width: 38px; height: 38px; flex-shrink: 0;
-  border: 1px solid rgba(200,164,90,.2);
-  display: grid; place-items: center;
-  color: var(--gold); font-size: .8rem;
-  transition: background .25s, border-color .25s;
-}
-.c-item:hover .c-item-ico { background: rgba(200,164,90,.1); border-color: var(--gold); }
-.c-item-txt strong { display: block; font-size: .84rem; font-weight: 500; color: var(--cream); }
-.c-item-txt span { font-size: .76rem; color: var(--cream-3); }
-
-.social-row { display: flex; gap: 10px; margin-top: 28px; flex-wrap: wrap; }
-.social-link {
-  display: flex; align-items: center; gap: 9px;
-  padding: 9px 16px;
-  border: 1px solid rgba(200,164,90,.15);
-  color: var(--cream-2); font-size: .74rem; letter-spacing: .08em;
-  transition: all .25s;
-}
-.social-link i { color: var(--gold); }
-.social-link:hover { border-color: var(--gold); color: var(--cream); background: var(--gold-dim); }
-
-/* Contact CTA card */
-.contact-card {
-  background: var(--ink-2);
-  border: 1px solid rgba(200,164,90,.18);
-  padding: 48px 44px; text-align: center;
-  position: relative; overflow: hidden;
-}
-.contact-card::before {
-  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1.5px;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
-}
-.contact-card-icon { font-size: 2.2rem; color: var(--gold); margin-bottom: 20px; }
-.contact-card h3 {
-  font-family: var(--ff-display); font-size: 1.7rem; letter-spacing: .04em;
-  color: var(--cream); margin-bottom: 12px;
-}
-.contact-card p { font-size: .86rem; color: var(--cream-3); line-height: 1.65; margin-bottom: 28px; }
-.contact-card .btn { width: 100%; justify-content: center; padding: 15px; font-size: .78rem; }
-.contact-card-note {
-  display: flex; align-items: center; justify-content: center; gap: 7px;
-  margin-top: 14px; font-size: .74rem; color: var(--gold); letter-spacing: .09em;
-}
-
-/* ═══════════════════════════════════════════════════════════
-   FOOTER
-═══════════════════════════════════════════════════════════ */
-.footer {
-  background: var(--ink);
-  border-top: 1px solid rgba(200,164,90,.1);
-  padding-block: 34px;
-}
-.footer-inner {
-  display: flex; align-items: center; justify-content: space-between;
-  flex-wrap: wrap; gap: 16px;
-}
-.footer-brand { font-family: var(--ff-display); font-size: .9rem; letter-spacing: .12em; color: var(--cream-3); }
-.footer-brand em { color: var(--gold); font-style: normal; }
-.footer-links { display: flex; gap: 28px; }
-.footer-links a { font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--cream-3); transition: color .2s; }
-.footer-links a:hover { color: var(--gold); }
-.footer-copy { font-size: .7rem; color: var(--cream-3); }
-
-/* ═══════════════════════════════════════════════════════════
-   BACK TO TOP
-═══════════════════════════════════════════════════════════ */
-#back-top {
-  position: fixed; bottom: 28px; right: 28px; z-index: 200;
-  width: 40px; height: 40px;
-  background: var(--ink-2);
-  border: 1px solid rgba(200,164,90,.28);
-  display: grid; place-items: center;
-  color: var(--gold); font-size: .75rem;
-  opacity: 0; visibility: hidden;
-  transition: all .3s ease;
-  cursor: pointer;
-}
-#back-top.show { opacity: 1; visibility: visible; }
-#back-top:hover { background: var(--gold-dim); border-color: var(--gold); }
-
-/* ═══════════════════════════════════════════════════════════
-   REVEAL ANIMATIONS
-═══════════════════════════════════════════════════════════ */
-.rev   { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
-.rev-l { opacity: 0; transform: translateX(-24px); transition: opacity .7s ease, transform .7s ease; }
-.rev-r { opacity: 0; transform: translateX(24px);  transition: opacity .7s ease, transform .7s ease; }
-.rev.in, .rev-l.in, .rev-r.in { opacity: 1; transform: none; }
-.d1{transition-delay:.08s} .d2{transition-delay:.16s} .d3{transition-delay:.24s}
-.d4{transition-delay:.32s} .d5{transition-delay:.40s} .d6{transition-delay:.48s}
-
-/* ═══════════════════════════════════════════════════════════
-   RESPONSIVE — TABLET (≤1024px)
-═══════════════════════════════════════════════════════════ */
-@media (max-width: 1024px) {
-  :root { --space-xl: 88px; }
-
-  /* Hero: stack text above photo */
-  .hero {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto auto;
-    min-height: auto;
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Gabriel Venancio · Personal Trainer",
+    "url": "https://personal-gabriel.vercel.app/",
+    "image": "https://personal-gabriel.vercel.app/og-image.jpg",
+    "telephone": "+55 21 97691-3725",
+    "email": "gvenancio13pg@gmail.com",
+    "description": "Personal training presencial, consultoria online e treino em pequenos grupos com o professor de Educação Física Gabriel Venancio (CREF 066381).",
+    "address": { "@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR" },
+    "areaServed": [{ "@type": "City", "name": "Rio de Janeiro" }, { "@type": "Country", "name": "Brasil" }],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "06:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:00", "closes": "14:00" }
+    ],
+    "sameAs": ["https://instagram.com/venanciogabriel._"],
+    "founder": {
+      "@type": "Person",
+      "name": "Gabriel Venancio",
+      "jobTitle": "Personal Trainer e Professor de Educação Física",
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "IBMR" }
+    }
   }
-  .hero-text {
-    grid-row: 1;
-    padding: 120px var(--space-md) 56px;
-    padding-left: var(--space-md);
-  }
-  .hero-photo-col {
-    grid-row: 2;
-    width: 100%;
-    /* min-height: always shows at least this much.
-       height: auto lets it expand if the grid needs more.    */
-    min-height: 460px;
-    height: 50vw;            /* scales with viewport, caps at 50vw on wide tablets */
-    max-height: 560px;       /* never taller than this on tablet */
-  }
-  .hero-photo-col img {
-    /* img is already position:absolute from desktop rule — just confirm */
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: top center;
-  }
-  .hero-photo-col .photo-fade {
-    background:
-      linear-gradient(180deg, var(--ink) 0%, transparent 20%),
-      linear-gradient(0deg,   var(--ink) 0%, transparent 22%);
-  }
-  .corner--tl, .corner--br { display: none; }
-  .hero-cred-card { left: 16px; right: 16px; max-width: calc(100% - 32px); }
-  .scroll-cue { display: none; }
-
-  /* Grids: single column */
-  .about-grid,
-  .diff-grid,
-  .contact-grid { grid-template-columns: 1fr; gap: 52px; }
-  .about-photo-wrap { max-width: 380px; }
-  .about-years { bottom: -12px; right: -12px; }
-  .diff-photo-col { display: none; } /* hide on tablet, show on desktop only */
-  .services-lede { grid-template-columns: 1fr; gap: 20px; }
-  .services-grid,
-  .testi-grid,
-  .plans-grid { grid-template-columns: 1fr; gap: 3px; }
-  .results-grid { grid-template-columns: 1fr 1fr; gap: 3px; }
-  .result-card { aspect-ratio: 3/4; }
-
-  /* Nav */
-  .nav-cref { display: none; }
-  .nav-links { display: none; }
-  .nav-hamburger { display: flex; }
-}
-
-/* ═══════════════════════════════════════════════════════════
-   RESPONSIVE — MOBILE (≤768px)
-═══════════════════════════════════════════════════════════ */
-@media (max-width: 768px) {
-  :root { --space-xl: 68px; --space-md: 20px; }
-
-  .wrap { padding-inline: 20px; }
-  .hero-text { padding: 110px 20px 48px; }
-  .hero-photo-col {
-    min-height: 400px;       /* raised from 320px — ensures image is impactful */
-    height: 55vw;            /* responsive: ~400px on 720px screen */
-    max-height: 480px;
-  }
-  .hero-metrics { gap: 24px; flex-wrap: wrap; }
-  .hero-ctas .btn { flex: 1; min-width: 0; justify-content: center; }
-
-  .cred-strip-inner { gap: 18px; }
-  .cred-divider { display: none; }
-
-  .about-photo-wrap { max-width: 100%; }
-  .about-photo-wrap::before { display: none; }
-
-  .results-grid { grid-template-columns: 1fr; }
-  .result-card { aspect-ratio: 16/9; }
-
-  .contact-card { padding: 36px 28px; }
-
-  .footer-inner { flex-direction: column; text-align: center; }
-  .footer-links { justify-content: center; }
-
-  #back-top { bottom: 20px; right: 20px; }
-}
-
-/* ═══════════════════════════════════════════════════════════
-   RESPONSIVE — SMALL (≤480px)
-═══════════════════════════════════════════════════════════ */
-@media (max-width: 480px) {
-  .hero-photo-col {
-    min-height: 360px;       /* raised from 260px — still prominent on small phones */
-    height: 80vw;            /* ~360px on 450px screen */
-    max-height: 440px;
-  }
-  .hero-cred-card {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-    padding: 14px 18px;
-    bottom: 16px;            /* explicit bottom anchor inside taller container */
-  }
-  .result-card { aspect-ratio: 4/3; }
-  .hero-metrics { gap: 20px; }
-  .metric-n { font-size: 1.7rem; }
-}
-</style>
+  </script>
 </head>
 <body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-dumbbell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-dumbbell" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z"/> <path d="m2.5 21.5 1.4-1.4"/> <path d="m20.1 3.9 1.4-1.4"/> <path d="M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z"/> <path d="m9.6 14.4 4.8-4.8"/></symbol>
+<symbol id="i-laptop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-laptop" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/> <path d="M20.054 15.987H3.946"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-users" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/> <path d="M16 3.128a4 4 0 0 1 0 7.744"/> <path d="M22 21v-2a4 4 0 0 0-3-3.87"/> <circle cx="9" cy="7" r="4"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-target" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10"/> <circle cx="12" cy="12" r="6"/> <circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-trending-up" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 7h6v6"/> <path d="m22 7-8.5 8.5-5-5L2 17"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-shield-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/> <path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-flask-conical" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/> <path d="M6.453 15h11.094"/> <path d="M8.5 2h7"/></symbol>
+<symbol id="i-grad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-graduation-cap" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/> <path d="M22 10v6"/> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="i-idcard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-id-card" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M13 19a4 4 0 0 0-8 0"/> <path d="M16 10h2"/> <path d="M16 14h2"/> <circle cx="9" cy="12" r="3"/> <rect x="2" y="5" width="20" height="14" rx="2"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-trophy" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2"/> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2"/> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3"/> <path d="M4 22h16"/> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"/> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-mail" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/> <rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-map-pin" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/> <circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-clock" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10"/> <path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-arrow-right" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-arrowup" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10"/> <path d="M7 17 17 7"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-plus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="M12 5v14"/></symbol>
+<symbol id="i-chevup" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-chevron-up" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m18 15-6-6-6 6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18"/> <path d="m6 6 12 12"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-quote" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/> <path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></symbol>
+<symbol id="i-apple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-apple" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 6.528V3a1 1 0 0 1 1-1"/> <path d="M18.237 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.472A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.763 10 3 3 0 0 0 3.648.648 5.5 5.5 0 0 1 5.178 0A3 3 0 0 0 18.237 21"/></symbol>
+<symbol id="i-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-activity" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-calendar-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M8 2v3"/> <path d="M16 2v3"/> <rect x="3" y="3" width="18" height="18" rx="2"/> <path d="M3 9h18"/> <path d="m9 15 2 2 4-4"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-message-circle" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-chevron-left" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m15 18-6-6 6-6"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-chevron-right" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-zoom-in" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="11" cy="11" r="8"/> <line x1="21" x2="16.65" y1="21" y2="16.65"/> <line x1="11" x2="11" y1="8" y2="14"/> <line x1="8" x2="14" y1="11" y2="11"/></symbol>
+<symbol id="i-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-heart-pulse" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/> <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-flame" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="currentColor"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+</svg>
 
-<!-- ══════════════ LOADER ══════════════ -->
-<div id="loader">
-  <div class="ld-word">GABRIEL VENANCIO</div>
-  <div class="ld-bar"></div>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============================== PRELOADER ============================== -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <svg class="preloader__mark" viewBox="0 0 64 64" focusable="false">
+      <defs>
+        <linearGradient id="pl-metal" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#F3DA9B" />
+          <stop offset=".5" stop-color="#C9A45C" />
+          <stop offset="1" stop-color="#8A6A2E" />
+        </linearGradient>
+      </defs>
+      <rect class="frame" x="1.5" y="1.5" width="61" height="61" rx="12.5" />
+      <path d="M29 17H14.5V47H29V34.5H22" />
+      <path d="M35.5 17L42.75 46L50 17" />
+    </svg>
+    <div class="preloader__name">Gabriel Venancio</div>
+    <div class="preloader__role">Personal Trainer</div>
+    <div class="preloader__bar"><span id="preloader-bar"></span></div>
+  </div>
 </div>
 
-<!-- ══════════════ MOBILE DRAWER ══════════════ -->
-<nav class="nav-drawer" id="drawer" role="dialog" aria-label="Menu de navegação">
-  <a href="#sobre"       onclick="closeDrawer()">Sobre</a>
-  <a href="#servicos"    onclick="closeDrawer()">Serviços</a>
-  <a href="#resultados"  onclick="closeDrawer()">Resultados</a>
-  <a href="#depoimentos" onclick="closeDrawer()">Depoimentos</a>
-  <a href="#planos"      onclick="closeDrawer()">Planos</a>
-  <a href="#contato"     onclick="closeDrawer()">Contato</a>
-  <button class="btn btn--gold drawer-cta" onclick="openWA(); closeDrawer()">
-    <i class="fab fa-whatsapp"></i> Agendar Avaliação
-  </button>
-</nav>
+<div class="progress" aria-hidden="true"><span></span></div>
 
-<!-- ══════════════ HEADER ══════════════ -->
+<!-- ============================== HEADER ============================== -->
 <header class="header" id="header">
-  <nav class="nav wrap">
-    <a href="#inicio" class="nav-logo" aria-label="Início">
-      <div class="nav-logo-icon"><i class="fas fa-dumbbell"></i></div>
-      <span class="nav-logo-name">GABRIEL <em>VENANCIO</em></span>
+  <nav class="nav container" aria-label="Navegação principal">
+    <a href="#inicio" class="brand" aria-label="Gabriel Venancio, voltar ao início">
+      <img class="brand__mark" src="favicon.svg" width="38" height="38" alt="" />
+      <span class="brand__text">
+        <span class="brand__name">Gabriel <span>Venancio</span></span>
+        <span class="brand__role">Personal Trainer · CREF 066381</span>
+      </span>
     </a>
 
-    <ul class="nav-links" role="list">
+    <ul class="nav__links">
       <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#trajetoria">Trajetória</a></li>
       <li><a href="#servicos">Serviços</a></li>
       <li><a href="#resultados">Resultados</a></li>
-      <li><a href="#depoimentos">Depoimentos</a></li>
       <li><a href="#planos">Planos</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
 
-    <div class="nav-actions">
-      <span class="nav-cref">CREF 066381</span>
-      <button class="btn btn--gold" onclick="openWA()">
-        <span><i class="fab fa-whatsapp"></i>&nbsp; Agendar Avaliação</span>
-      </button>
-      <button class="nav-hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
-        <span></span><span></span><span></span>
+    <div class="nav__actions">
+      <a class="btn btn--gold btn--sm" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa>
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+        Agendar avaliação
+      </a>
+      <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer">
+        <span class="burger__lines" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
     </div>
   </nav>
 </header>
 
-<main>
+<!-- Menu mobile -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <nav aria-label="Menu mobile">
+    <ul class="drawer__links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#trajetoria">Trajetória</a></li>
+      <li><a href="#atleta">Atleta</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#metodo">Método</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+  <div class="drawer__footer">
+    <a class="btn btn--gold btn--block" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa>
+      <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+      Agendar avaliação gratuita
+    </a>
+    <div class="drawer__social">
+      <a class="social" href="https://instagram.com/venanciogabriel._" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true"><use href="#i-instagram" /></svg> @venanciogabriel._
+      </a>
+    </div>
+  </div>
+</div>
 
-<!-- ══════════════ HERO ══════════════ -->
-<section class="hero" id="inicio" aria-label="Apresentação">
-  <div class="hero-atmo" aria-hidden="true"></div>
-  <div class="hero-grid-lines" aria-hidden="true"></div>
+<main id="conteudo">
 
-  <!-- Text column -->
-  <div class="hero-text">
-    <div class="hero-inner">
-      <div class="hero-badge rev d1">
-        <i class="fas fa-medal"></i>
-        Personal Trainer de Elite — Rio de Janeiro
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__beams"></div>
+    <div class="hero__grid"></div>
+    <div class="hero__spot"></div>
+    <div class="ghost-word hero__ghost" data-parallax="-0.12">Disciplina</div>
+    <div class="hero__particles" id="particles"></div>
+  </div>
+
+  <div class="hero__content">
+    <p class="hero__eyebrow" data-hero style="--d:100">
+      <span class="live">Rio de Janeiro</span>
+      <span class="dot" aria-hidden="true"></span>
+      <span>Presencial · Semi-presencial · Online</span>
+    </p>
+
+    <h1 class="hero__title" id="hero-title">
+      <span class="line line--1"><span style="--d:200">Gabriel</span></span>
+      <span class="line line--2"><span style="--d:320">Venancio</span></span>
+      <span class="sr-only"> — Personal Trainer, Professor de Educação Física e Atleta de Fisiculturismo</span>
+    </h1>
+
+    <p class="hero__tagline" data-hero style="--d:500">
+      Ciência no método. <span>Disciplina na execução.</span>
+    </p>
+
+    <p class="hero__text" data-hero style="--d:600">
+      Personal trainer, professor de Educação Física e atleta de fisiculturismo.
+      Especialista em Biomecânica e pós-graduado em Nutrição Esportiva, construo
+      programas individualizados para quem leva a própria evolução a sério.
+    </p>
+
+    <div class="hero__ctas" data-hero style="--d:700">
+      <a class="btn btn--gold" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa data-magnetic>
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+        Agendar avaliação
+      </a>
+      <a class="btn btn--ghost" href="#trajetoria" data-magnetic>
+        Minha trajetória
+        <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+      </a>
+    </div>
+
+    <dl class="stats" data-hero style="--d:820">
+      <div class="stat">
+        <dt class="sr-only">Anos de experiência</dt>
+        <dd class="stat__n"><span data-count="3">3</span><span class="suffix">+</span></dd>
+        <dd class="stat__l" aria-hidden="true">Anos de experiência</dd>
       </div>
+      <div class="stat">
+        <dt class="sr-only">Alunos transformados</dt>
+        <dd class="stat__n"><span data-count="100">100</span><span class="suffix">+</span></dd>
+        <dd class="stat__l" aria-hidden="true">Alunos transformados</dd>
+      </div>
+      <div class="stat">
+        <dt class="sr-only">Satisfação dos alunos</dt>
+        <dd class="stat__n"><span data-count="98">98</span><span class="suffix">%</span></dd>
+        <dd class="stat__l" aria-hidden="true">Satisfação</dd>
+      </div>
+    </dl>
+  </div>
 
-      <h1 class="hero-h1 rev d2">
-        SEU CORPO<br>
-        <span class="line-gold">TRANSFORMADO</span><br>
-        COM CIÊNCIA
-      </h1>
+  <div class="hero__visual">
+    <div class="hero__halo" aria-hidden="true"></div>
+    <div class="hero__ring" aria-hidden="true" data-parallax="0.06"></div>
 
-      <p class="hero-sub rev d3">
-        <strong>Chega de treino genérico que não entrega resultado.</strong>
-        Metodologia científica, acompanhamento individualizado e disciplina real
-        para quem leva a transformação a sério.
+    <div class="hero__photo">
+      <picture data-parallax="0.08">
+        <source type="image/webp"
+                srcset="assets/img/hero-gabriel-640.webp 640w, assets/img/hero-gabriel-1000.webp 1000w"
+                sizes="(max-width: 960px) 90vw, 45vw" />
+        <img src="assets/img/hero-gabriel-640.png" width="1000" height="1333"
+             alt="Gabriel Venancio, personal trainer, de braços cruzados e sorrindo, vestindo camisa de personal trainer"
+             fetchpriority="high" decoding="async" id="hero-img" />
+      </picture>
+    </div>
+    <div class="hero__floor" aria-hidden="true"></div>
+
+    <div class="float-card float-card--a" data-parallax="0.18" aria-hidden="true">
+      <span class="float-card__icon"><svg class="icon"><use href="#i-idcard" /></svg></span>
+      <span><small>Registro profissional</small><strong>CREF 066381</strong></span>
+    </div>
+    <div class="float-card float-card--b" data-parallax="-0.1" aria-hidden="true">
+      <span class="float-card__icon"><svg class="icon"><use href="#i-trophy" /></svg></span>
+      <span><small>Atleta</small><strong>Fisiculturismo</strong></span>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#sobre" aria-label="Rolar para a próxima seção">
+    <span class="scroll-cue__mouse" aria-hidden="true"></span>
+    <span aria-hidden="true">Role</span>
+  </a>
+</section>
+
+<!-- ============================== CREDENCIAIS (marquee) ============================== -->
+<section class="marquee" aria-label="Credenciais">
+  <div class="marquee__track">
+    <ul class="marquee__group">
+      <li class="marquee__item"><svg class="icon" aria-hidden="true"><use href="#i-grad" /></svg> Formado IBMR 2023</li>
+      <li class="marquee__sep" aria-hidden="true"></li>
+      <li class="marquee__item"><svg class="icon" aria-hidden="true"><use href="#i-idcard" /></svg> CREF 066381</li>
+      <li class="marquee__sep" aria-hidden="true"></li>
+      <li class="marquee__item"><svg class="icon" aria-hidden="true"><use href="#i-activity" /></svg> Especialista em Biomecânica</li>
+      <li class="marquee__sep" aria-hidden="true"></li>
+      <li class="marquee__item"><svg class="icon" aria-hidden="true"><use href="#i-apple" /></svg> Pós-graduação em Nutrição Esportiva</li>
+      <li class="marquee__sep" aria-hidden="true"></li>
+      <li class="marquee__item"><svg class="icon" aria-hidden="true"><use href="#i-trophy" /></svg> Atleta de Fisiculturismo</li>
+      <li class="marquee__sep" aria-hidden="true"></li>
+      <li class="marquee__item"><svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg> Rio de Janeiro, RJ</li>
+      <li class="marquee__sep" aria-hidden="true"></li>
+    </ul>
+    <ul class="marquee__group" aria-hidden="true">
+      <li class="marquee__item"><svg class="icon"><use href="#i-grad" /></svg> Formado IBMR 2023</li>
+      <li class="marquee__sep"></li>
+      <li class="marquee__item"><svg class="icon"><use href="#i-idcard" /></svg> CREF 066381</li>
+      <li class="marquee__sep"></li>
+      <li class="marquee__item"><svg class="icon"><use href="#i-activity" /></svg> Especialista em Biomecânica</li>
+      <li class="marquee__sep"></li>
+      <li class="marquee__item"><svg class="icon"><use href="#i-apple" /></svg> Pós-graduação em Nutrição Esportiva</li>
+      <li class="marquee__sep"></li>
+      <li class="marquee__item"><svg class="icon"><use href="#i-trophy" /></svg> Atleta de Fisiculturismo</li>
+      <li class="marquee__sep"></li>
+      <li class="marquee__item"><svg class="icon"><use href="#i-pin" /></svg> Rio de Janeiro, RJ</li>
+      <li class="marquee__sep"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================== SOBRE ============================== -->
+<section class="section about" id="sobre" aria-labelledby="sobre-title">
+  <div class="ghost-word about__ghost" aria-hidden="true" data-parallax="0.1">Método</div>
+  <div class="container about__grid">
+
+    <div class="about__media" data-reveal="left">
+      <div class="about__frame">
+        <picture>
+          <source type="image/webp" srcset="assets/img/retrato-700.webp 700w, assets/img/retrato-1200.webp 1200w" sizes="(max-width: 960px) 90vw, 40vw" />
+          <img src="assets/img/retrato-700.jpg" width="700" height="933" loading="lazy" decoding="async"
+               alt="Retrato profissional de Gabriel Venancio de braços cruzados" data-parallax="-0.06" />
+        </picture>
+        <p class="about__caption">Prof. Gabriel Venancio<span>CREF 066381</span></p>
+      </div>
+      <div class="about__badge">
+        <b><span data-count="3">3</span>+</b>
+        <span>Anos de<br />experiência</span>
+      </div>
+    </div>
+
+    <div class="about__copy">
+      <p class="eyebrow" data-reveal>Sobre mim</p>
+      <h2 class="h2 split" id="sobre-title" data-split>Mais do que treino. <em>Um método.</em></h2>
+
+      <p data-reveal>
+        Sou <strong>Gabriel Venancio</strong>, profissional de Educação Física <strong>formado em 2023 pelo IBMR</strong>,
+        com especialização em Biomecânica e pós-graduação em Nutrição Esportiva. Atuo como professor e personal trainer,
+        com registro profissional no CREF sob o nº 066381.
+      </p>
+      <p data-reveal>
+        Também sou <strong>atleta de fisiculturismo</strong>. Subir ao palco exige planejamento, constância e atenção a cada
+        detalhe. É essa mesma disciplina que levo para o programa de cada aluno.
+      </p>
+      <p data-reveal>
+        Minha missão é transformar vidas pelo movimento, pela ciência e pela disciplina.
+        <strong>Não vendo promessas: entrego método, presença e resultado verificável.</strong>
       </p>
 
-      <div class="hero-ctas rev d4">
-        <button class="btn btn--gold" onclick="openWA()">
-          <span><i class="fab fa-whatsapp"></i>&nbsp; Começar Agora</span>
-        </button>
-        <a href="#planos" class="btn btn--ghost">Ver Planos</a>
-      </div>
+      <ul class="pillars" data-reveal>
+        <li class="pillar">
+          <svg class="icon" aria-hidden="true"><use href="#i-grad" /></svg>
+          <strong>Professor</strong>
+          <span>Formação acadêmica e base científica</span>
+        </li>
+        <li class="pillar">
+          <svg class="icon" aria-hidden="true"><use href="#i-target" /></svg>
+          <strong>Personal Trainer</strong>
+          <span>Acompanhamento individual e próximo</span>
+        </li>
+        <li class="pillar">
+          <svg class="icon" aria-hidden="true"><use href="#i-trophy" /></svg>
+          <strong>Atleta</strong>
+          <span>Vive na prática o processo que orienta</span>
+        </li>
+      </ul>
 
-      <div class="hero-metrics rev d5">
-        <div>
-          <div class="metric-n">100+</div>
-          <div class="metric-l">Alunos Transformados</div>
-        </div>
-        <div>
-          <div class="metric-n">3+</div>
-          <div class="metric-l">Anos de Experiência</div>
-        </div>
-        <div>
-          <div class="metric-n">98%</div>
-          <div class="metric-l">Satisfação</div>
-        </div>
-      </div>
-    </div>
-  </div>
+      <ul class="checklist" data-reveal>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Formado em Educação Física, IBMR, 2023</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Especialização em Biomecânica Aplicada</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Pós-graduação em Nutrição Esportiva</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Registro profissional CREF 066381</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Atendimento presencial, semi-presencial e online</li>
+      </ul>
 
-  <!-- Photo column -->
-  <div class="hero-photo-col" aria-hidden="true">
-    <img src="img/gabriel1.jpg"
-         alt="Prof. Gabriel Venancio — Personal Trainer"
-         loading="eager" />
-    <div class="photo-fade"></div>
-    <div class="corner corner--tl"></div>
-    <div class="corner corner--br"></div>
-    <div class="hero-cred-card">
-      <div class="cred-card-icon"><i class="fas fa-trophy"></i></div>
-      <div class="cred-card-text">
-        <strong>Formado IBMR · Pós em Nutrição Esportiva</strong>
-        <span>Especialista em Biomecânica · CREF 066381</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="scroll-cue" aria-hidden="true">
-    <div class="scroll-cue-line"></div>
-    <span>Scroll</span>
-  </div>
-</section>
-
-<!-- ══════════════ CREDENTIAL STRIP ══════════════ -->
-<div class="cred-strip" aria-label="Credenciais">
-  <div class="cred-strip-inner wrap">
-    <div class="cred-chip"><i class="fas fa-graduation-cap"></i> Formado IBMR 2023</div>
-    <div class="cred-divider" aria-hidden="true"></div>
-    <div class="cred-chip"><i class="fas fa-id-card"></i> CREF 066381</div>
-    <div class="cred-divider" aria-hidden="true"></div>
-    <div class="cred-chip"><i class="fas fa-flask"></i> Especialista em Biomecânica</div>
-    <div class="cred-divider" aria-hidden="true"></div>
-    <div class="cred-chip"><i class="fas fa-apple-alt"></i> Pós-Grad. Nutrição Esportiva</div>
-    <div class="cred-divider" aria-hidden="true"></div>
-    <div class="cred-chip"><i class="fas fa-map-marker-alt"></i> Rio de Janeiro, RJ</div>
-  </div>
-</div>
-
-<!-- ══════════════ SOBRE ══════════════ -->
-<section class="section" id="sobre" aria-labelledby="sobre-h">
-  <div class="wrap">
-    <div class="about-grid">
-
-      <div class="about-photo-wrap rev-l">
-        <img src="img/gabriel3.jpg" alt="Prof. Gabriel Venancio" loading="lazy" />
-        <div class="about-years">
-          <span class="n">3+</span>
-          <span class="l">Anos de<br>Experiência</span>
-        </div>
-      </div>
-
-      <div class="about-copy rev-r">
-        <div class="eyebrow">Sobre Mim</div>
-        <h2 class="section-h" id="sobre-h">Prof. Gabriel<br>Venancio</h2>
-        <div class="gold-bar"></div>
-        <p class="about-copy">Sou profissional de Educação Física, <strong>formado em 2023 na IBMR</strong>, com especialização em Biomecânica e pós-graduação em Nutrição Esportiva.</p>
-        <p class="about-copy">Minha missão é transformar vidas pelo movimento, pela ciência e pela disciplina. <strong>Não vendo promessas — entrego método, presença e resultado verificável.</strong></p>
-        <ul class="cred-list">
-          <li><i class="fas fa-check"></i> Formado em Educação Física — IBMR, 2023</li>
-          <li><i class="fas fa-check"></i> Especialização em Biomecânica Aplicada</li>
-          <li><i class="fas fa-check"></i> Pós-Graduação em Nutrição Esportiva</li>
-          <li><i class="fas fa-check"></i> Registro Profissional CREF 066381</li>
-          <li><i class="fas fa-check"></i> Presencial, semi-presencial e online</li>
-        </ul>
-        <div class="about-cta">
-          <button class="btn btn--gold" onclick="openWA()">
-            <span>Falar com Gabriel &nbsp;<i class="fab fa-whatsapp"></i></span>
-          </button>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════ RESULTADOS ══════════════ -->
-<section class="section section--alt" id="resultados" aria-labelledby="resultados-h">
-  <div class="wrap">
-    <div class="results-head">
-      <div class="rev">
-        <div class="eyebrow">Transformações Reais</div>
-        <h2 class="section-h" id="resultados-h">Resultados que<br>Falam por Si</h2>
-      </div>
-      <p class="section-p rev" style="max-width:280px">Alunos reais, resultados verificáveis. Corpo transformado, saúde recuperada, autoestima elevada.</p>
-    </div>
-
-    <div class="results-grid">
-      <div class="result-card rev d1">
-        <img src="img/marcos.jpg" alt="Marcos — +8kg de massa muscular" loading="lazy" />
-        <div class="result-card-over">
-          <div>
-            <strong>Marcos</strong>
-            <span>+8kg de massa muscular</span>
-          </div>
-        </div>
-      </div>
-      <div class="result-card rev d2">
-        <img src="img/fernando.jpg" alt="Fernando Santos — Definição e massa" loading="lazy" />
-        <div class="result-card-over">
-          <div>
-            <strong>Fernando Santos, 27</strong>
-            <span>Definição + massa muscular</span>
-          </div>
-        </div>
-      </div>
-      <div class="result-card rev d3">
-        <div class="result-ph">
-          <i class="fas fa-user-check" aria-hidden="true"></i>
-          <span>Sua transformação aqui</span>
-        </div>
-        <div class="result-card-over">
-          <div>
-            <strong>O próximo pode ser você</strong>
-            <span>Agende sua avaliação gratuita</span>
-          </div>
-        </div>
+      <div class="about__ctas" data-reveal>
+        <a class="btn btn--gold" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa="Olá, Gabriel! Li sobre a sua trajetória no site e quero conversar sobre meus objetivos.">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+          Falar com Gabriel
+        </a>
+        <a class="link-arrow" href="#servicos">Ver serviços <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════════════ SERVIÇOS ══════════════ -->
-<section class="section" id="servicos" aria-labelledby="servicos-h">
-  <div class="wrap">
-    <div class="services-lede">
-      <div class="rev">
-        <div class="eyebrow">O que Ofereço</div>
-        <h2 class="section-h" id="servicos-h">Serviços</h2>
-      </div>
-      <p class="section-p rev">Cada modalidade foi pensada para um perfil de aluno. Escolha o que encaixa na sua rotina e objetivo.</p>
+<!-- ============================== TRAJETÓRIA ============================== -->
+<section class="section section--alt" id="trajetoria" aria-labelledby="trajetoria-title">
+  <div class="container timeline-wrap">
+    <div class="timeline-intro">
+      <p class="eyebrow" data-reveal>Trajetória</p>
+      <h2 class="h2 split" id="trajetoria-title" data-split>Formação, palco e <em>prática diária.</em></h2>
+      <p class="lead" data-reveal style="margin-top:22px">
+        Uma carreira construída sobre três bases: conhecimento científico, experiência
+        como atleta e acompanhamento próximo de cada aluno.
+      </p>
     </div>
 
-    <div class="services-grid">
-      <div class="svc-card svc-featured rev d1">
-        <div class="svc-badge">Mais Procurado</div>
-        <div class="svc-num">01</div>
-        <div class="svc-ico"><i class="fas fa-bullseye" aria-hidden="true"></i></div>
-        <h3 class="svc-title">Personal Training</h3>
-        <p class="svc-desc">Acompanhamento 100% presencial e individual. Máxima atenção, correção em tempo real, treino ajustado toda semana.</p>
-        <ul class="svc-feats">
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Avaliação física completa</li>
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Periodização científica</li>
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Correção postural contínua</li>
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Plano nutricional integrado</li>
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Suporte 24/7 via WhatsApp</li>
-        </ul>
-      </div>
+    <div class="timeline" id="timeline">
+      <span class="timeline__rail" aria-hidden="true"></span>
+      <span class="timeline__fill" aria-hidden="true"></span>
+      <ol class="timeline__list" role="list">
 
-      <div class="svc-card rev d2">
-        <div class="svc-num">02</div>
-        <div class="svc-ico"><i class="fas fa-laptop" aria-hidden="true"></i></div>
-        <h3 class="svc-title">Consultoria Online</h3>
-        <p class="svc-desc">Para quem não pode treinar presencialmente mas quer resultado real. Treino montado para você, com revisão semanal.</p>
-        <ul class="svc-feats">
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Treino personalizado via WhatsApp</li>
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Revisão semanal do plano</li>
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Orientação nutricional básica</li>
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Flexibilidade total de horário</li>
-        </ul>
-      </div>
-
-      <div class="svc-card rev d3">
-        <div class="svc-num">03</div>
-        <div class="svc-ico"><i class="fas fa-users" aria-hidden="true"></i></div>
-        <h3 class="svc-title">Treino em Grupo</h3>
-        <p class="svc-desc">Sessões em grupos de até 3 pessoas. Equilíbrio perfeito entre atenção individual, motivação coletiva e custo acessível.</p>
-        <ul class="svc-feats">
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Máximo 3 pessoas por sessão</li>
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Treino adaptado ao grupo</li>
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Dinâmica e motivação extras</li>
-          <li><i class="fas fa-chevron-right" aria-hidden="true"></i> Melhor custo-benefício</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════ DIFERENCIAIS ══════════════ -->
-<section class="section section--alt" id="diferenciais" aria-labelledby="diff-h">
-  <div class="wrap">
-    <div class="diff-grid">
-
-      <div>
-        <div class="rev">
-          <div class="eyebrow">Por Que Escolher Gabriel</div>
-          <h2 class="section-h" id="diff-h">A Diferença<br>Está no Método</h2>
-          <div class="gold-bar"></div>
-        </div>
-        <div class="diff-list rev d1">
-          <div class="diff-item">
-            <div class="diff-num">01</div>
-            <div class="diff-body">
-              <strong>Avaliação Física Real, Não Estimada</strong>
-              <p>Cada programa começa com análise de biometria, postura, mobilidade e histórico — sem achismo.</p>
-            </div>
-          </div>
-          <div class="diff-item">
-            <div class="diff-num">02</div>
-            <div class="diff-body">
-              <strong>Ciência Aplicada ao Treino</strong>
-              <p>Periodização baseada em evidências, fisiologia do exercício e biomecânica. Treino eficiente, seguro e progressivo.</p>
-            </div>
-          </div>
-          <div class="diff-item">
-            <div class="diff-num">03</div>
-            <div class="diff-body">
-              <strong>Visão Integrada: Treino + Nutrição</strong>
-              <p>Pós-graduado em Nutrição Esportiva, une treino e alimentação para maximizar o resultado.</p>
-            </div>
-          </div>
-          <div class="diff-item">
-            <div class="diff-num">04</div>
-            <div class="diff-body">
-              <strong>Acompanhamento Contínuo</strong>
-              <p>Suporte via WhatsApp, ajustes semanais, relatórios de evolução. Você nunca está sozinho no processo.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="diff-photo-col rev-r">
-        <img src="img/gabriel2.jpg" alt="Metodologia Gabriel Venancio" loading="lazy" />
-        <div class="diff-quote">
-          <p>"Resultado não é acidente. É método, consistência e a pessoa certa ao seu lado."</p>
-          <cite>— Prof. Gabriel Venancio</cite>
-        </div>
-      </div>
-
+      <li class="tl-item" data-reveal>
+        <span class="tl-item__dot" aria-hidden="true"></span>
+        <span class="tl-item__tag">2023</span>
+        <h3 class="tl-item__title">Graduação em Educação Física</h3>
+        <p>Formação concluída no IBMR, base acadêmica em fisiologia do exercício, treinamento e movimento humano.</p>
+      </li>
+      <li class="tl-item" data-reveal>
+        <span class="tl-item__dot" aria-hidden="true"></span>
+        <span class="tl-item__tag">Registro profissional</span>
+        <h3 class="tl-item__title">CREF 066381</h3>
+        <p>Atuação regulamentada como profissional de Educação Física, com a responsabilidade técnica que o aluno merece.</p>
+      </li>
+      <li class="tl-item" data-reveal>
+        <span class="tl-item__dot" aria-hidden="true"></span>
+        <span class="tl-item__tag">Especialização</span>
+        <h3 class="tl-item__title">Biomecânica</h3>
+        <p>Entender como o corpo produz e suporta força para prescrever exercícios com execução mais segura e eficiente.</p>
+      </li>
+      <li class="tl-item" data-reveal>
+        <span class="tl-item__dot" aria-hidden="true"></span>
+        <span class="tl-item__tag">Pós-graduação</span>
+        <h3 class="tl-item__title">Nutrição Esportiva</h3>
+        <p>Visão integrada entre treino e alimentação, para que esforço e rotina caminhem na mesma direção.</p>
+      </li>
+      <li class="tl-item" data-reveal>
+        <span class="tl-item__dot" aria-hidden="true"></span>
+        <span class="tl-item__tag">Palco</span>
+        <h3 class="tl-item__title">Atleta de fisiculturismo</h3>
+        <p>Experiência competitiva, incluindo o palco do Mr. Cabo Frio. Preparação, disciplina e constância vividas na prática.</p>
+      </li>
+      <li class="tl-item" data-reveal>
+        <span class="tl-item__dot" aria-hidden="true"></span>
+        <span class="tl-item__tag">Hoje</span>
+        <h3 class="tl-item__title">Personal trainer e consultor</h3>
+        <p>Atendimento presencial no Rio de Janeiro, semi-presencial e online para todo o Brasil.</p>
+      </li>
+      </ol>
     </div>
   </div>
 </section>
 
-<!-- ══════════════ DEPOIMENTOS ══════════════ -->
-<section class="section" id="depoimentos" aria-labelledby="dep-h">
-  <div class="wrap">
-    <div class="testi-header rev">
-      <div class="eyebrow" style="justify-content:center">Depoimentos</div>
-      <h2 class="section-h" id="dep-h">O Que Dizem<br>Meus Alunos</h2>
-      <p class="section-p">Resultados reais de pessoas reais. Veja quem já passou pela transformação.</p>
+<!-- ============================== ATLETA ============================== -->
+<section class="section athlete" id="atleta" aria-labelledby="atleta-title">
+  <div class="ghost-word athlete__ghost" aria-hidden="true" data-parallax="-0.08">Palco</div>
+  <div class="container athlete__grid">
+    <div class="athlete__copy">
+      <p class="eyebrow" data-reveal>Atleta de fisiculturismo</p>
+      <h2 class="h2 split" id="atleta-title" data-split>Do palco para <em>o seu treino.</em></h2>
+      <p data-reveal>
+        O fisiculturismo é um dos testes mais exigentes de disciplina: meses de planejamento,
+        controle de variáveis e consistência diária para estar pronto no dia certo.
+      </p>
+      <p data-reveal>
+        Gabriel conhece esse processo por dentro. Essa vivência se traduz em treinos com propósito,
+        leitura apurada da evolução do corpo e a firmeza necessária para manter o aluno no caminho.
+      </p>
+      <blockquote class="quote" data-reveal>
+        <svg class="icon" aria-hidden="true"><use href="#i-quote" /></svg>
+        <p>“Resultado não é acidente. É método, consistência e a pessoa certa ao seu lado.”</p>
+        <cite>Prof. Gabriel Venancio</cite>
+      </blockquote>
     </div>
 
-    <div class="testi-grid">
-      <div class="testi-card testi-hi rev d1">
-        <div class="testi-stars" aria-label="5 estrelas">
-          <i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i>
-          <i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i>
-          <i class="fas fa-star" aria-hidden="true"></i>
-        </div>
-        <p class="testi-text">Treino há 5 meses com o Gabriel e os resultados são incríveis. Finalmente consegui o corpo que sempre quis!</p>
-        <div class="testi-author">
-          <div class="testi-avatar">
-            <img src="img/marcos.jpg" alt="Marcos" loading="lazy" />
-          </div>
-          <div>
-            <div class="testi-name">Marcos</div>
-            <div class="testi-result">+8kg de massa muscular</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="testi-card rev d2">
-        <div class="testi-stars" aria-label="5 estrelas">
-          <i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i>
-          <i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i>
-          <i class="fas fa-star" aria-hidden="true"></i>
-        </div>
-        <p class="testi-text">Profissional incrível! Me ajudou a superar minhas limitações. Hoje me sinto muito mais disposto e saudável.</p>
-        <div class="testi-author">
-          <div class="testi-avatar">
-            <img src="img/fernando.jpg" alt="Fernando Santos" loading="lazy" />
-          </div>
-          <div>
-            <div class="testi-name">Fernando Santos, 27</div>
-            <div class="testi-result">Definição + massa muscular</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="testi-card rev d3">
-        <div class="testi-stars" aria-label="5 estrelas">
-          <i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i>
-          <i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i>
-          <i class="fas fa-star" aria-hidden="true"></i>
-        </div>
-        <p class="testi-text">O acompanhamento online superou minhas expectativas. Treino 100% personalizado, revisado toda semana. Vale muito!</p>
-        <div class="testi-author">
-          <div class="testi-avatar" aria-hidden="true"><i class="fas fa-user"></i></div>
-          <div>
-            <div class="testi-name">Aluno Online</div>
-            <div class="testi-result">Perda de gordura + condicionamento</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════ PLANOS ══════════════ -->
-<section class="section section--alt" id="planos" aria-labelledby="plans-h">
-  <div class="wrap">
-    <div class="plans-header rev">
-      <div class="eyebrow" style="justify-content:center">Investimento</div>
-      <h2 class="section-h" id="plans-h">Escolha Seu Plano</h2>
-      <p class="section-p">Consulte o valor e descubra qual modalidade encaixa melhor no seu objetivo e rotina.</p>
-    </div>
-
-    <div class="plans-grid">
-      <div class="plan-card rev d1">
-        <div class="plan-badge-wrap">Para quem quer flexibilidade</div>
-        <div class="plan-name">Online</div>
-        <div class="plan-tagline">Consultoria remota completa</div>
-        <div class="plan-price"><i class="fab fa-whatsapp" aria-hidden="true"></i>&nbsp; Consulte o valor</div>
-        <ul class="plan-feats">
-          <li><i class="fas fa-check" aria-hidden="true"></i> Treino personalizado via WhatsApp</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Suporte diário</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Revisão semanal do plano</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Orientação nutricional básica</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Atendimento em qualquer cidade</li>
-        </ul>
-        <button class="btn btn--ghost btn--full" onclick="openWA()">Saber Mais</button>
-      </div>
-
-      <div class="plan-card plan-hi rev d2">
-        <div class="plan-badge-wrap">Resultado máximo</div>
-        <div class="plan-name">Personal</div>
-        <div class="plan-tagline">Acompanhamento presencial individual</div>
-        <div class="plan-price"><i class="fab fa-whatsapp" aria-hidden="true"></i>&nbsp; Consulte o valor</div>
-        <ul class="plan-feats">
-          <li><i class="fas fa-check" aria-hidden="true"></i> Treino 100% individualizado</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Presença e correção em tempo real</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Avaliação física mensal</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Plano nutricional integrado</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Suporte 24/7</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Relatório de evolução</li>
-        </ul>
-        <button class="btn btn--gold btn--full" onclick="openWA()"><span>Agendar Consulta</span></button>
-      </div>
-
-      <div class="plan-card rev d3">
-        <div class="plan-badge-wrap">Melhor custo-benefício</div>
-        <div class="plan-name">Grupo</div>
-        <div class="plan-tagline">Até 3 pessoas por sessão</div>
-        <div class="plan-price"><i class="fab fa-whatsapp" aria-hidden="true"></i>&nbsp; Consulte o valor</div>
-        <ul class="plan-feats">
-          <li><i class="fas fa-check" aria-hidden="true"></i> Grupos de no máximo 3 pessoas</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Treino adaptado ao grupo</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Atenção individualizada mantida</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Motivação coletiva</li>
-          <li><i class="fas fa-check" aria-hidden="true"></i> Preço mais acessível</li>
-        </ul>
-        <button class="btn btn--ghost btn--full" onclick="openWA()">Formar Grupo</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════ CTA BAND ══════════════ -->
-<div class="cta-band" aria-label="Chamada para ação">
-  <div class="wrap rev">
-    <div class="eyebrow" style="justify-content:center">Primeira consulta gratuita</div>
-    <h2 class="section-h">Pronto para<br>Começar de Verdade?</h2>
-    <p class="section-p">Agende agora sua avaliação gratuita. Sem compromisso — uma conversa honesta sobre seus objetivos e o caminho para chegar lá.</p>
-    <div class="cta-band-actions">
-      <button class="btn btn--gold" onclick="openWA()">
-        <span><i class="fab fa-whatsapp"></i>&nbsp; Falar no WhatsApp</span>
+    <div class="gallery" id="galeria" aria-label="Galeria de fotos">
+      <button class="gallery__item clip-reveal" type="button" data-index="0">
+        <picture>
+          <source type="image/webp" srcset="assets/img/palco-mr-cabo-frio-800.webp 800w, assets/img/palco-mr-cabo-frio-1400.webp 1400w" sizes="(max-width: 640px) 100vw, 35vw" />
+          <img src="assets/img/palco-mr-cabo-frio-800.jpg" width="800" height="1067" loading="lazy" decoding="async"
+               alt="Gabriel Venancio no palco do Mr. Cabo Frio, com medalha no peito" />
+        </picture>
+        <span class="gallery__label">No palco · Mr. Cabo Frio <svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg></span>
       </button>
-      <a href="#planos" class="btn btn--ghost">Ver Planos</a>
+      <button class="gallery__item clip-reveal" type="button" data-index="1">
+        <picture>
+          <source type="image/webp" srcset="assets/img/medalha-700.webp 700w, assets/img/medalha-1200.webp 1200w" sizes="(max-width: 640px) 50vw, 18vw" />
+          <img src="assets/img/medalha-700.jpg" width="700" height="933" loading="lazy" decoding="async"
+               alt="Gabriel Venancio sorrindo com a medalha da competição" />
+        </picture>
+        <span class="gallery__label">Medalha <svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg></span>
+      </button>
+      <button class="gallery__item clip-reveal" type="button" data-index="2">
+        <picture>
+          <source type="image/webp" srcset="assets/img/pose-competicao-800.webp 800w, assets/img/pose-competicao-1400.webp 1400w" sizes="(max-width: 640px) 50vw, 18vw" />
+          <img src="assets/img/pose-competicao-800.jpg" width="800" height="1067" loading="lazy" decoding="async"
+               alt="Gabriel Venancio fazendo pose após a competição de fisiculturismo" />
+        </picture>
+        <span class="gallery__label">Pós-competição <svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg></span>
+      </button>
+      <button class="gallery__item clip-reveal" type="button" data-index="3">
+        <picture>
+          <source type="image/webp" srcset="assets/img/retrato-700.webp 700w, assets/img/retrato-1200.webp 1200w" sizes="(max-width: 640px) 100vw, 35vw" />
+          <img src="assets/img/retrato-700.jpg" width="700" height="933" loading="lazy" decoding="async"
+               alt="Retrato profissional de Gabriel Venancio" />
+        </picture>
+        <span class="gallery__label">Personal trainer <svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg></span>
+      </button>
     </div>
   </div>
-</div>
+</section>
 
-<!-- ══════════════ CONTATO ══════════════ -->
-<section class="section" id="contato" aria-labelledby="contact-h">
-  <div class="wrap">
-    <div class="contact-grid">
+<!-- ============================== SERVIÇOS ============================== -->
+<section class="section" id="servicos" aria-labelledby="servicos-title">
+  <div class="container">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow" data-reveal>O que ofereço</p>
+        <h2 class="h2 split" id="servicos-title" data-split>Serviços pensados para <em>o seu objetivo.</em></h2>
+      </div>
+      <p class="lead" data-reveal>
+        Cada modalidade foi desenhada para um perfil de aluno. Escolha a que encaixa na sua
+        rotina e no seu objetivo. Na dúvida, a avaliação gratuita ajuda a decidir.
+      </p>
+    </div>
 
-      <div class="contact-lede rev-l">
-        <div class="eyebrow">Entre em Contato</div>
-        <h2 class="section-h" id="contact-h">Vamos Conversar<br>Sobre Seus Objetivos</h2>
-        <div class="gold-bar"></div>
-        <p>Atendo presencialmente no Rio de Janeiro, semi-presencial e 100% online para todo o Brasil.</p>
+    <div class="services__grid">
+      <article class="card card--featured" data-tilt data-reveal style="--i:0">
+        <span class="card__badge">Mais procurado</span>
+        <span class="card__num" aria-hidden="true">01</span>
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-target" /></svg></span>
+        <h3 class="card__title">Personal Training</h3>
+        <p class="card__for">Presencial · Individual</p>
+        <p class="card__desc">Acompanhamento 100% presencial e individual. Máxima atenção, correção em tempo real e treino ajustado toda semana.</p>
+        <ul class="card__list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Avaliação física completa</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Periodização científica</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Correção postural contínua</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Orientação nutricional integrada ao treino</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Suporte 24/7 via WhatsApp</li>
+        </ul>
+        <a class="btn btn--gold btn--block card__cta" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa="Olá, Gabriel! Tenho interesse no Personal Training presencial. Podemos agendar uma avaliação?">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg> Quero o personal
+        </a>
+      </article>
 
-        <div class="contact-items">
-          <div class="c-item" onclick="openWA()" role="button" tabindex="0" aria-label="Contato via WhatsApp">
-            <div class="c-item-ico"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
-            <div class="c-item-txt">
-              <strong>(21) 97691-3725</strong>
-              <span>WhatsApp — clique para conversar</span>
-            </div>
+      <article class="card" data-tilt data-reveal style="--i:1">
+        <span class="card__num" aria-hidden="true">02</span>
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-laptop" /></svg></span>
+        <h3 class="card__title">Consultoria Online</h3>
+        <p class="card__for">Para qualquer cidade</p>
+        <p class="card__desc">Para quem não pode treinar presencialmente, mas quer resultado real. Treino montado para você, com revisão semanal.</p>
+        <ul class="card__list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Treino personalizado via WhatsApp</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Revisão semanal do plano</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Orientação nutricional básica</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Flexibilidade total de horário</li>
+        </ul>
+        <a class="btn btn--ghost btn--block card__cta" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa="Olá, Gabriel! Tenho interesse na Consultoria Online. Como funciona?">
+          Quero a consultoria <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+        </a>
+      </article>
+
+      <article class="card" data-tilt data-reveal style="--i:2">
+        <span class="card__num" aria-hidden="true">03</span>
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-users" /></svg></span>
+        <h3 class="card__title">Treino em Grupo</h3>
+        <p class="card__for">Até 3 pessoas</p>
+        <p class="card__desc">Sessões em grupos de até 3 pessoas: equilíbrio entre atenção individual, motivação coletiva e investimento mais acessível.</p>
+        <ul class="card__list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Máximo de 3 pessoas por sessão</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Treino adaptado ao grupo</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Dinâmica e motivação extras</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Melhor custo-benefício</li>
+        </ul>
+        <a class="btn btn--ghost btn--block card__cta" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa="Olá, Gabriel! Quero montar um grupo de treino (até 3 pessoas). Como funciona?">
+          Quero treinar em grupo <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+        </a>
+      </article>
+    </div>
+
+    <div class="goals" data-reveal>
+      <p class="goals__label">Objetivos que acompanho</p>
+      <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-dumbbell" /></svg> Ganho de massa muscular</span>
+      <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-trend" /></svg> Definição muscular</span>
+      <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-flame" /></svg> Perda de gordura</span>
+      <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-pulse" /></svg> Condicionamento físico</span>
+      <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-activity" /></svg> Correção postural</span>
+      <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg> Saúde e disposição</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== MÉTODO (diferenciais) ============================== -->
+<section class="section section--alt method" id="metodo" aria-labelledby="metodo-title">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow eyebrow--center" data-reveal>Por que escolher Gabriel</p>
+      <h2 class="h2 split" id="metodo-title" data-split>A diferença está <em>no método.</em></h2>
+      <p class="lead" data-reveal>Quatro pilares que transformam esforço em evolução mensurável, do primeiro dia ao acompanhamento contínuo.</p>
+    </div>
+
+    <ol class="steps">
+      <li class="step" data-reveal style="--i:0">
+        <div class="step__head">
+          <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-calendar" /></svg></span>
+          <span class="step__num" aria-hidden="true">01</span>
+        </div>
+        <h3>Avaliação física real, não estimada</h3>
+        <p>Cada programa começa com análise de biometria, postura, mobilidade e histórico. Sem achismo.</p>
+      </li>
+      <li class="step" data-reveal style="--i:1">
+        <div class="step__head">
+          <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-flask" /></svg></span>
+          <span class="step__num" aria-hidden="true">02</span>
+        </div>
+        <h3>Ciência aplicada ao treino</h3>
+        <p>Periodização baseada em evidências, fisiologia do exercício e biomecânica. Treino eficiente, seguro e progressivo.</p>
+      </li>
+      <li class="step" data-reveal style="--i:2">
+        <div class="step__head">
+          <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-apple" /></svg></span>
+          <span class="step__num" aria-hidden="true">03</span>
+        </div>
+        <h3>Visão integrada: treino e nutrição</h3>
+        <p>Com pós-graduação em Nutrição Esportiva, Gabriel alinha treino e alimentação para potencializar o seu resultado.</p>
+      </li>
+      <li class="step" data-reveal style="--i:3">
+        <div class="step__head">
+          <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-chat" /></svg></span>
+          <span class="step__num" aria-hidden="true">04</span>
+        </div>
+        <h3>Acompanhamento contínuo</h3>
+        <p>Suporte via WhatsApp, ajustes semanais e relatórios de evolução. Você nunca está sozinho no processo.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================== RESULTADOS + DEPOIMENTOS ============================== -->
+<section class="section" id="resultados" aria-labelledby="resultados-title">
+  <span id="depoimentos" aria-hidden="true"></span>
+  <div class="container">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow" data-reveal>Transformações e depoimentos</p>
+        <h2 class="h2 split" id="resultados-title" data-split>Resultados que <em>falam por si.</em></h2>
+      </div>
+      <p class="lead" data-reveal>Alunos reais, resultados verificáveis. Corpo transformado, saúde recuperada e autoestima elevada, nas palavras de quem viveu o processo.</p>
+    </div>
+
+    <div class="results__grid">
+      <article class="result" data-reveal style="--i:0">
+        <div class="result__media">
+          <picture>
+            <source type="image/webp" srcset="assets/img/aluno-marcos-320.webp 320w, assets/img/aluno-marcos-640.webp 640w" sizes="(max-width: 640px) 100vw, 25vw" />
+            <img src="assets/img/aluno-marcos-640.jpg" width="640" height="960" loading="lazy" decoding="async" alt="Marcos, aluno de Gabriel Venancio, treinando na barra fixa" />
+          </picture>
+          <span class="result__tag">+8 kg de massa muscular</span>
+        </div>
+        <div class="result__body">
+          <div class="stars" role="img" aria-label="Avaliação 5 de 5 estrelas">
+            <svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg>
           </div>
-          <div class="c-item" onclick="openEmail()" role="button" tabindex="0" aria-label="Enviar email">
-            <div class="c-item-ico"><i class="fas fa-envelope" aria-hidden="true"></i></div>
-            <div class="c-item-txt">
-              <strong>gvenancio13pg@gmail.com</strong>
-              <span>Email — resposta em até 24h</span>
-            </div>
+          <blockquote class="result__quote">“Treino há 5 meses com o Gabriel e os resultados são incríveis. Finalmente consegui o corpo que sempre quis!”</blockquote>
+          <div class="result__author">
+            <div><strong>Marcos</strong><span>+8 kg de massa muscular</span></div>
           </div>
-          <div class="c-item">
-            <div class="c-item-ico"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
-            <div class="c-item-txt">
-              <strong>Rio de Janeiro, RJ</strong>
-              <span>Presencial · Semi-presencial · Online</span>
-            </div>
+        </div>
+      </article>
+
+      <article class="result" data-reveal style="--i:1">
+        <div class="result__media">
+          <picture>
+            <source type="image/webp" srcset="assets/img/aluno-fernando-320.webp 320w, assets/img/aluno-fernando-640.webp 640w" sizes="(max-width: 640px) 100vw, 25vw" />
+            <img src="assets/img/aluno-fernando-640.jpg" width="640" height="512" loading="lazy" decoding="async" alt="Fernando Santos, aluno de Gabriel Venancio, mostrando os braços de costas" />
+          </picture>
+          <span class="result__tag">Definição + massa muscular</span>
+        </div>
+        <div class="result__body">
+          <div class="stars" role="img" aria-label="Avaliação 5 de 5 estrelas">
+            <svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg>
           </div>
-          <div class="c-item">
-            <div class="c-item-ico"><i class="fas fa-clock" aria-hidden="true"></i></div>
-            <div class="c-item-txt">
-              <strong>Seg–Sex: 6h–22h &nbsp;·&nbsp; Sáb: 8h–19h &nbsp;·&nbsp; Dom: 8h–14h</strong>
+          <blockquote class="result__quote">“Profissional incrível! Me ajudou a superar minhas limitações. Hoje me sinto muito mais disposto e saudável.”</blockquote>
+          <div class="result__author">
+            <div><strong>Fernando Santos, 27</strong><span>Definição + massa muscular</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="result result--text" data-reveal style="--i:2">
+        <div class="result__body">
+          <div class="stars" role="img" aria-label="Avaliação 5 de 5 estrelas">
+            <svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg>
+          </div>
+          <blockquote class="result__quote">“O acompanhamento online superou minhas expectativas. Treino 100% personalizado, revisado toda semana. Vale muito!”</blockquote>
+          <div class="result__author">
+            <span class="avatar" aria-hidden="true"><svg class="icon"><use href="#i-laptop" /></svg></span>
+            <div><strong>Aluno da consultoria online</strong><span>Perda de gordura + condicionamento</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="result result--cta" data-reveal style="--i:3">
+        <div class="result__body">
+          <p class="eyebrow" style="margin-bottom:0">Sua vez</p>
+          <h3>O próximo pode ser você.</h3>
+          <p>Agende sua avaliação gratuita e descubra o caminho para o seu objetivo.</p>
+          <a class="btn btn--gold" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa>
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg> Começar agora
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PLANOS ============================== -->
+<section class="section section--alt" id="planos" aria-labelledby="planos-title">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow eyebrow--center" data-reveal>Investimento</p>
+      <h2 class="h2 split" id="planos-title" data-split>Escolha <em>seu plano.</em></h2>
+      <p class="lead" data-reveal>Consulte os valores e descubra qual modalidade encaixa melhor no seu objetivo e na sua rotina.</p>
+    </div>
+
+    <div class="plans__grid">
+      <article class="card plan" data-tilt data-reveal style="--i:0">
+        <p class="plan__kicker">Para quem quer flexibilidade</p>
+        <h3 class="plan__name">Online</h3>
+        <p class="plan__tagline">Consultoria remota completa</p>
+        <p class="plan__price"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg> Consulte o valor</p>
+        <ul class="card__list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Treino personalizado via WhatsApp</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Suporte diário</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Revisão semanal do plano</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Orientação nutricional básica</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Atendimento em qualquer cidade</li>
+        </ul>
+        <a class="btn btn--ghost btn--block card__cta" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa="Olá, Gabriel! Quero saber mais sobre o plano Online.">Saber mais</a>
+      </article>
+
+      <article class="card card--featured plan" data-tilt data-reveal style="--i:1">
+        <span class="card__badge">Resultado máximo</span>
+        <p class="plan__kicker">Acompanhamento completo</p>
+        <h3 class="plan__name">Personal</h3>
+        <p class="plan__tagline">Acompanhamento presencial individual</p>
+        <p class="plan__price"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg> Consulte o valor</p>
+        <ul class="card__list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Treino 100% individualizado</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Presença e correção em tempo real</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Avaliação física mensal</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Orientação nutricional integrada</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Suporte 24/7</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Relatório de evolução</li>
+        </ul>
+        <a class="btn btn--gold btn--block card__cta" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa="Olá, Gabriel! Quero agendar uma consulta para o plano Personal.">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg> Agendar consulta
+        </a>
+      </article>
+
+      <article class="card plan" data-tilt data-reveal style="--i:2">
+        <p class="plan__kicker">Melhor custo-benefício</p>
+        <h3 class="plan__name">Grupo</h3>
+        <p class="plan__tagline">Até 3 pessoas por sessão</p>
+        <p class="plan__price"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg> Consulte o valor</p>
+        <ul class="card__list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Grupos de no máximo 3 pessoas</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Treino adaptado ao grupo</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Atenção individualizada mantida</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Motivação coletiva</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Investimento mais acessível</li>
+        </ul>
+        <a class="btn btn--ghost btn--block card__cta" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa="Olá, Gabriel! Quero formar um grupo de treino. Como funciona o plano Grupo?">Formar grupo</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CTA BAND ============================== -->
+<section class="cta-band" aria-labelledby="cta-title">
+  <div class="cta-band__bg" aria-hidden="true" data-parallax="0.15">
+    <picture>
+      <source type="image/webp" srcset="assets/img/pose-competicao-1400.webp" />
+      <img src="assets/img/pose-competicao-1400.jpg" width="1400" height="1867" loading="lazy" decoding="async" alt="" />
+    </picture>
+  </div>
+  <div class="cta-band__sweep" aria-hidden="true"></div>
+  <div class="container">
+    <p class="eyebrow eyebrow--center" data-reveal>Primeira consulta gratuita</p>
+    <h2 class="h2 split" id="cta-title" data-split>Pronto para começar <em>de verdade?</em></h2>
+    <p class="lead" data-reveal>Agende agora sua avaliação gratuita. Sem compromisso: uma conversa honesta sobre seus objetivos e o caminho para chegar lá.</p>
+    <div class="cta-band__actions" data-reveal>
+      <a class="btn btn--gold" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa data-magnetic>
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg> Falar no WhatsApp
+      </a>
+      <a class="btn btn--ghost" href="#planos" data-magnetic>Ver planos</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="container faq__grid">
+    <div class="faq__aside">
+      <p class="eyebrow" data-reveal>Dúvidas frequentes</p>
+      <h2 class="h2 split" id="faq-title" data-split>Antes de <em>começar.</em></h2>
+      <p class="lead" data-reveal style="margin-top:22px">Respostas diretas sobre como funciona o acompanhamento. Ficou alguma dúvida? Fale comigo.</p>
+      <a class="btn btn--ghost" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa="Olá, Gabriel! Tenho uma dúvida sobre o acompanhamento." data-reveal>
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg> Tirar uma dúvida
+      </a>
+    </div>
+
+    <div class="faq__list">
+      <details class="faq-item" data-reveal>
+        <summary>Como funciona a avaliação gratuita?<svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg></summary>
+        <div class="faq-item__body">
+          <p>Na primeira consulta, analisamos seu histórico, seus objetivos e seu condicionamento atual, sem custo e sem compromisso. Você sai com clareza sobre o que precisa fazer e qual modalidade faz mais sentido para você.</p>
+        </div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Qual a diferença entre o personal e a consultoria online?<svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg></summary>
+        <div class="faq-item__body">
+          <p>No <strong>Personal</strong>, Gabriel acompanha cada sessão presencialmente, corrige a execução em tempo real e faz avaliação física mensal. Na <strong>Consultoria Online</strong>, você recebe o treino personalizado via WhatsApp, com revisão semanal do plano e flexibilidade total de horário.</p>
+        </div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Moro fora do Rio de Janeiro. Posso ser aluno?<svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg></summary>
+        <div class="faq-item__body">
+          <p>Sim. A consultoria online atende alunos em qualquer cidade do Brasil. O atendimento presencial e o semi-presencial são realizados no Rio de Janeiro.</p>
+        </div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Como funciona o treino em grupo?<svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg></summary>
+        <div class="faq-item__body">
+          <p>As sessões reúnem no máximo 3 pessoas, com treino adaptado ao grupo e atenção individualizada mantida. É a opção com melhor custo-benefício para quem gosta de treinar acompanhado.</p>
+        </div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>O acompanhamento inclui orientação sobre alimentação?<svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg></summary>
+        <div class="faq-item__body">
+          <p>Sim. Com pós-graduação em Nutrição Esportiva, Gabriel oferece orientação nutricional alinhada ao treino: integrada no plano Personal e básica na consultoria online.</p>
+        </div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Quais são os horários de atendimento?<svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg></summary>
+        <div class="faq-item__body">
+          <p>Segunda a sexta, das 6h às 22h. Sábado, das 8h às 19h. Domingo, das 8h às 14h.</p>
+        </div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Quanto custa?<svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg></summary>
+        <div class="faq-item__body">
+          <p>Os valores variam conforme a modalidade e são informados diretamente pelo WhatsApp. A avaliação inicial é gratuita.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CONTATO ============================== -->
+<section class="section section--alt contact" id="contato" aria-labelledby="contato-title">
+  <div class="container contact__grid">
+    <div>
+      <p class="eyebrow" data-reveal>Entre em contato</p>
+      <h2 class="h2 split" id="contato-title" data-split>Vamos conversar sobre <em>seus objetivos.</em></h2>
+      <p class="contact__lead" data-reveal>Atendo presencialmente no Rio de Janeiro, no formato semi-presencial e 100% online para todo o Brasil.</p>
+
+      <ul class="contact-list" data-reveal>
+        <li>
+          <a class="contact-item" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa>
+            <span class="contact-item__icon" aria-hidden="true"><svg class="icon"><use href="#i-whatsapp" /></svg></span>
+            <span><strong>(21) 97691-3725</strong><span>WhatsApp · toque para conversar</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-item" href="mailto:gvenancio13pg@gmail.com?subject=Contato%20via%20site">
+            <span class="contact-item__icon" aria-hidden="true"><svg class="icon"><use href="#i-mail" /></svg></span>
+            <span><strong>gvenancio13pg@gmail.com</strong><span>E-mail · resposta em até 24h</span></span>
+          </a>
+        </li>
+        <li>
+          <div class="contact-item">
+            <span class="contact-item__icon" aria-hidden="true"><svg class="icon"><use href="#i-pin" /></svg></span>
+            <span><strong>Rio de Janeiro, RJ</strong><span>Presencial · Semi-presencial · Online</span></span>
+          </div>
+        </li>
+        <li>
+          <div class="contact-item">
+            <span class="contact-item__icon" aria-hidden="true"><svg class="icon"><use href="#i-clock" /></svg></span>
+            <span>
+              <strong class="hours"><span>Seg a Sex: 6h às 22h</span><span>Sáb: 8h às 19h · Dom: 8h às 14h</span></strong>
               <span>Horário de atendimento</span>
-            </div>
+            </span>
+          </div>
+        </li>
+      </ul>
+
+      <div class="socials" data-reveal>
+        <a class="social" href="https://instagram.com/venanciogabriel._" target="_blank" rel="noopener" aria-label="Instagram @venanciogabriel._ (abre em nova aba)">
+          <svg class="icon" aria-hidden="true"><use href="#i-instagram" /></svg> @venanciogabriel._
+        </a>
+        <span class="social social--static">
+          <svg class="icon" aria-hidden="true"><use href="#i-facebook" /></svg> Gabriel Venancio
+        </span>
+      </div>
+    </div>
+
+    <div class="form-card" data-reveal="scale">
+      <p class="eyebrow" style="margin-bottom:14px">Avaliação gratuita</p>
+      <h3 class="form-card__title">Agende sua avaliação</h3>
+      <p class="form-card__text">Conte rapidamente o seu objetivo. A mensagem é montada e enviada pelo seu WhatsApp, sem cadastro.</p>
+
+      <form class="form" id="lead-form" novalidate>
+        <div class="field">
+          <label for="f-name">Seu nome</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="60" placeholder="Como você se chama?" aria-describedby="f-name-err" />
+          <p class="field__error" id="f-name-err" aria-live="polite"></p>
+        </div>
+        <div class="form__row">
+          <div class="field">
+            <label for="f-goal">Objetivo</label>
+            <select id="f-goal" name="goal" required aria-describedby="f-goal-err">
+              <option value="">Selecione</option>
+              <option>Ganho de massa muscular</option>
+              <option>Definição muscular</option>
+              <option>Perda de gordura</option>
+              <option>Condicionamento físico</option>
+              <option>Saúde e disposição</option>
+              <option>Outro</option>
+            </select>
+            <p class="field__error" id="f-goal-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-mode">Modalidade</label>
+            <select id="f-mode" name="mode">
+              <option>Ainda não sei</option>
+              <option>Personal (presencial)</option>
+              <option>Semi-presencial</option>
+              <option>Consultoria online</option>
+              <option>Treino em grupo</option>
+            </select>
           </div>
         </div>
-
-        <div class="social-row">
-          <a href="https://instagram.com/venanciogabriel._" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
-            <i class="fab fa-instagram" aria-hidden="true"></i> @venanciogabriel._
-          </a>
-          <a href="#" class="social-link" aria-label="Facebook">
-            <i class="fab fa-facebook" aria-hidden="true"></i> Gabriel Venancio
-          </a>
+        <div class="field">
+          <label for="f-msg">Mensagem <small>(opcional)</small></label>
+          <textarea id="f-msg" name="message" maxlength="400" placeholder="Rotina, disponibilidade, histórico de treino…"></textarea>
         </div>
-      </div>
-
-      <div class="contact-card rev-r">
-        <div class="contact-card-icon" aria-hidden="true"><i class="fas fa-dumbbell"></i></div>
-        <h3>Avaliação<br>Gratuita</h3>
-        <p>Na primeira consulta, analisamos seu histórico, objetivos e condicionamento atual — sem custo. Você sai com clareza total sobre o que precisa fazer.</p>
-        <button class="btn btn--gold" onclick="openWA()">
-          <span><i class="fab fa-whatsapp"></i>&nbsp; Agendar Agora</span>
+        <button class="btn btn--gold btn--block" type="submit">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg> Enviar pelo WhatsApp
         </button>
-        <div class="contact-card-note">
-          <i class="fas fa-gift" aria-hidden="true"></i>
-          <span>100% gratuita, sem compromisso</span>
-        </div>
-      </div>
-
+        <p class="form__note"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> 100% gratuita, sem compromisso</p>
+        <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </div>
 </section>
 
 </main>
 
-<!-- ══════════════ FOOTER ══════════════ -->
+<!-- ============================== FOOTER ============================== -->
 <footer class="footer">
-  <div class="wrap">
-    <div class="footer-inner">
-      <div class="footer-brand">GABRIEL <em>VENANCIO</em> · Personal Trainer</div>
-      <div class="footer-links">
-        <a href="#">Política de Privacidade</a>
-        <a href="#">Termos de Uso</a>
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#inicio" class="brand" aria-label="Gabriel Venancio, voltar ao início">
+          <img class="brand__mark" src="favicon.svg" width="38" height="38" alt="" loading="lazy" />
+          <span class="brand__text">
+            <span class="brand__name">Gabriel <span>Venancio</span></span>
+            <span class="brand__role">Personal Trainer · CREF 066381</span>
+          </span>
+        </a>
+        <p>Professor de Educação Física, personal trainer e atleta de fisiculturismo. Método, presença e disciplina a serviço da sua evolução.</p>
       </div>
-      <div class="footer-copy">© 2025 · Dev. Guilherme dos Santos</div>
+      <nav aria-label="Rodapé">
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#trajetoria">Trajetória</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#planos">Planos</a></li>
+          <li><a href="#faq">Dúvidas frequentes</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa>WhatsApp · (21) 97691-3725</a></li>
+          <li><a href="mailto:gvenancio13pg@gmail.com?subject=Contato%20via%20site">gvenancio13pg@gmail.com</a></li>
+          <li><a href="https://instagram.com/venanciogabriel._" target="_blank" rel="noopener">Instagram · @venanciogabriel._</a></li>
+          <li><span>Rio de Janeiro, RJ</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__word" aria-hidden="true">Venancio</p>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Gabriel Venancio · Personal Trainer · CREF 066381</span>
+      <span>Dev. Guilherme dos Santos</span>
     </div>
   </div>
 </footer>
 
-<button id="back-top" onclick="scrollTop()" aria-label="Voltar ao topo">
-  <i class="fas fa-chevron-up" aria-hidden="true"></i>
+<!-- Floating UI -->
+<button class="to-top" id="to-top" type="button" aria-label="Voltar ao topo">
+  <svg class="ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" /></svg>
+  <svg class="icon" aria-hidden="true"><use href="#i-chevup" /></svg>
 </button>
 
-<script>
-(function () {
-  'use strict';
+<div class="mobile-cta" id="mobile-cta">
+  <a class="btn btn--gold" href="https://wa.me/5521976913725" target="_blank" rel="noopener" data-wa>
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg> Avaliação gratuita
+  </a>
+  <a class="btn btn--ghost" href="https://instagram.com/venanciogabriel._" target="_blank" rel="noopener" aria-label="Instagram">
+    <svg class="icon" aria-hidden="true"><use href="#i-instagram" /></svg>
+  </a>
+</div>
 
-  /* ── LOADER ─────────────────────────────────────── */
-  window.addEventListener('load', function () {
-    setTimeout(function () {
-      var el = document.getElementById('loader');
-      if (el) el.classList.add('out');
-    }, 1600);
-  });
+<!-- Lightbox -->
+<dialog class="lightbox" id="lightbox" aria-label="Galeria de fotos ampliada">
+  <div class="lightbox__bar">
+    <span class="lightbox__count" id="lb-count">01 / 04</span>
+    <button class="lb-btn" type="button" data-lb="close" aria-label="Fechar galeria"><svg class="icon" aria-hidden="true"><use href="#i-close" /></svg></button>
+  </div>
+  <div class="lightbox__stage">
+    <button class="lb-btn lb-nav lb-nav--prev" type="button" data-lb="prev" aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-prev" /></svg></button>
+    <img id="lb-img" src="data:," alt="" />
+    <button class="lb-btn lb-nav lb-nav--next" type="button" data-lb="next" aria-label="Próxima foto"><svg class="icon" aria-hidden="true"><use href="#i-next" /></svg></button>
+  </div>
+  <p class="lightbox__caption" id="lb-caption"></p>
+</dialog>
 
-  /* ── HEADER STICK + BACK-TOP ─────────────────────── */
-  var header  = document.getElementById('header');
-  var backTop = document.getElementById('back-top');
-  window.addEventListener('scroll', function () {
-    var y = window.scrollY;
-    if (header)  header.classList.toggle('stuck', y > 60);
-    if (backTop) backTop.classList.toggle('show',  y > 400);
-    highlightNav(y);
-  }, { passive: true });
-
-  /* ── SCROLL-SPY NAV ─────────────────────────────── */
-  var navAs   = document.querySelectorAll('.nav-links a');
-  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
-  function highlightNav(y) {
-    var mid = y + window.innerHeight * 0.45;
-    var cur = '';
-    sections.forEach(function (s) { if (s.offsetTop <= mid) cur = s.id; });
-    navAs.forEach(function (a) {
-      var active = a.getAttribute('href') === '#' + cur;
-      a.classList.toggle('active', active);
-    });
-  }
-
-  /* ── MOBILE DRAWER ──────────────────────────────── */
-  var ham    = document.getElementById('hamburger');
-  var drawer = document.getElementById('drawer');
-  function openDrawer() {
-    drawer.classList.add('open');
-    ham.classList.add('open');
-    ham.setAttribute('aria-expanded', 'true');
-    document.body.style.overflow = 'hidden';
-  }
-  window.closeDrawer = function () {
-    drawer.classList.remove('open');
-    ham.classList.remove('open');
-    ham.setAttribute('aria-expanded', 'false');
-    document.body.style.overflow = '';
-  };
-  if (ham) ham.addEventListener('click', function () {
-    drawer.classList.contains('open') ? closeDrawer() : openDrawer();
-  });
-  // close on backdrop click
-  drawer.addEventListener('click', function (e) {
-    if (e.target === drawer) closeDrawer();
-  });
-
-  /* ── SCROLL REVEAL ──────────────────────────────── */
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.rev, .rev-l, .rev-r').forEach(function (el) {
-      io.observe(el);
-    });
-  } else {
-    document.querySelectorAll('.rev, .rev-l, .rev-r').forEach(function (el) {
-      el.classList.add('in');
-    });
-  }
-
-  /* ── BACK TO TOP ────────────────────────────────── */
-  window.scrollTop = function () {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  /* ── CONTACT ACTIONS ────────────────────────────── */
-  window.openWA = function () {
-    var msg = encodeURIComponent(
-      'Ol\u00e1, Gabriel! Vi seu site e gostaria de agendar uma avalia\u00e7\u00e3o gratuita.'
-    );
-    window.open('https://wa.me/5521976913725?text=' + msg, '_blank', 'noopener');
-  };
-  window.openEmail = function () {
-    window.location.href = 'mailto:gabrielvenancio@email.com?subject=Contato%20via%20Site';
-  };
-
-  /* ── KEYBOARD: contact items ────────────────────── */
-  document.querySelectorAll('.c-item[role="button"]').forEach(function (el) {
-    el.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); }
-    });
-  });
-
-  /* ── IMAGE ERROR HANDLER ────────────────────────── */
-  document.querySelectorAll('img').forEach(function (img) {
-    img.addEventListener('error', function () {
-      img.style.opacity = '0.2';
-      img.style.filter  = 'grayscale(1)';
-    });
-  });
-
-}());
-</script>
 </body>
 </html>

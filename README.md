@@ -1,34 +1,53 @@
-## 💪 Portfólio - Professor de Educação Física
+## 💪 Gabriel Venancio — Personal Trainer
 
-Este é um projeto de portfólio desenvolvido para um professor de Educação Física formado em 2023, com pós-graduação em Biomecânica e Nutrição Esportiva, além de experiência como atleta de fisiculturismo. O objetivo do site é apresentar sua trajetória, especializações e serviços de forma profissional e atrativa.
+Site profissional do professor de Educação Física e personal trainer **Gabriel Venancio** (CREF 066381), formado em 2023 pelo IBMR, especialista em Biomecânica, pós-graduado em Nutrição Esportiva e atleta de fisiculturismo. O site apresenta sua trajetória, serviços e planos, e converte visitantes em contatos via WhatsApp.
 
-## 🛠 Tecnologias Utilizadas
+## 🛠 Tecnologias
 
-**HTML5** – Estrutura da página
+- **HTML5 semântico**, com Open Graph, JSON-LD (schema.org) e metadados de SEO
+- **CSS3** organizado em design tokens (`assets/css/main.css`)
+- **JavaScript puro** em módulos isolados (`assets/js/main.js`), sem bibliotecas externas
+- Ícones em sprite SVG inline (Lucide, licença ISC · Simple Icons, CC0)
+- Fontes: Anton + Manrope (Google Fonts)
 
-**CSS3** – Estilização responsiva e moderna
+## 📁 Estrutura
 
-**JavaScript** – Funcionalidades interativas
-
-**Visual Studio Code** – Editor de código utilizado no desenvolvimento
+```
+index.html              Página única
+assets/css/main.css     Estilos (tokens, componentes, responsivo, reduced-motion)
+assets/js/main.js       Interações e animações
+assets/img/             Imagens otimizadas (WebP + JPG/PNG de fallback)
+img/                    Fotos originais em alta resolução (não usadas diretamente pelo site)
+favicon.svg/.ico/.png   Favicon (monograma GV) · apple-touch-icon.png · icon-192/512.png
+og-image.jpg            Imagem de compartilhamento (1200×630)
+site.webmanifest        Manifesto PWA básico
+vercel.json             Cabeçalhos de segurança e cache
+robots.txt · sitemap.xml
+```
 
 ## 📌 Funcionalidades
 
-Página inicial com apresentação profissional
+- Preloader com monograma animado (sai assim que fontes e foto principal carregam)
+- Hero cinematográfico: luz que segue o cursor, parallax, partículas e contadores
+- Seções: Sobre, Trajetória (timeline animada), Atleta + galeria com lightbox, Serviços, Método, Resultados e depoimentos, Planos, FAQ, Contato
+- Formulário que monta a mensagem e abre o WhatsApp (nenhum dado é armazenado)
+- Links de WhatsApp com mensagem pré-preenchida por contexto
+- Menu mobile acessível (foco preso, `Esc` fecha), barra de CTA fixa no mobile
+- Acessibilidade: navegação por teclado, `prefers-reduced-motion`, contraste AA
+- Funciona sem JavaScript (conteúdo visível, links ativos)
 
-Seções de especializações, serviços e contato
+## 🧪 Rodando localmente
 
-Design responsivo para diferentes dispositivos
+```bash
+python3 -m http.server 8080
+```
 
-Animações e efeitos leves com JavaScript
+Acesse `http://localhost:8080`.
 
-## 🎯 Objetivo do Projeto
-
-Criar uma presença digital impactante para o professor, destacando sua formação, experiência no fisiculturismo e abordagem técnica e personalizada com seus alunos.
-
-## Site no ar
+## 🌐 Site no ar
 
 - https://personal-gabriel.vercel.app/
 
-📩 Contato
-Para dúvidas, sugestões ou colaborações, entre em contato pelo LinkedIn ou email: guilherme.devsoft@gmail.com
+## 📩 Contato do desenvolvedor
+
+Para dúvidas, sugestões ou colaborações, entre em contato pelo LinkedIn ou e-mail: guilherme.devsoft@gmail.com
